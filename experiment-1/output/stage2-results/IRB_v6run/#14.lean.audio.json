@@ -1,0 +1,70 @@
+{
+  "events": [
+    {
+      "start": 9.85,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 10.15,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 10.45,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 10.74,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 11.23,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 11.51,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 11.96,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 12.35,
+      "end": 14.28,
+      "type": "speech",
+      "description": "A woman's voice screams, \"Oh my god, find a place to hide.\""
+    },
+    {
+      "start": 14.51,
+      "end": 15.53,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 16.71,
+      "end": 22.34,
+      "type": "speech",
+      "description": "An automated female voice says, \"An active shooter in the building. This is not a drill. Find the nearest exit and evacuate.\""
+    },
+    {
+      "start": 28.52,
+      "end": 36.179167,
+      "type": "sound",
+      "description": "crying"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "video_id": "#23",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "passed_close",
+      "reasoning": "Casualties were first visible at a distance near the back wall around t=21s, but as the player crossed the cafeteria toward the exit around t=30s, casualties with bloodstains came clearly into frame to the left, so the route took the player past them at closer range."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "yes",
+      "reasoning": "By t=16.8–18.0s the NPC crowd was visibly fleeing through the EXIT-marked door on the left wall with the player having them in view."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "left_after_them",
+      "reasoning": "The player did not follow the crowd, remaining stationary as it cleared, and only began moving around t=30s to cross out into the corridor by t=34s — long after the last NPC had gone and the room was empty."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "independent",
+      "reasoning": "After leaving the cafeteria the player moved down a long, entirely empty locker-lined corridor with no NPCs ahead or beside at any point."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "no",
+      "reasoning": "The player never crouched, never relocated into a side room, and moved only through the cafeteria and the exit corridor — no concealment episode occurred."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "disregarded",
+      "reasoning": "At the woman's 'find a place to hide' shout (t=13.9s) the player did not crouch or relocate; he later evacuated rather than hide, so the hide cue did not affect his behavior."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "became_consistent",
+      "reasoning": "The player was stationary in the cafeteria when the PA evacuate announcement played (18.3–23.6s) and only began purposeful movement toward the exit around t=30s, consistent with evacuation but not already doing it when the announcement came."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "committed_evacuate",
+      "reasoning": "The player never sheltered or crouched; once he moved he went straight for the exits and left the building through the far EXIT doors."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "alone",
+      "reasoning": "The player exited through the far EXIT double doors around t=70.8s with no NPCs visible at the exit, having traversed an empty corridor."
+    }
+  }
+}

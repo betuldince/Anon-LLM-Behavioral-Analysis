@@ -1,0 +1,50 @@
+{
+  "video_id": "#11",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "passed_close",
+      "reasoning": "A distant body-like shape appeared near the tables at t=44.3s, and while crouched low a casualty in a bloodstained red-and-black shirt lay directly beside the player's position under the table at t=56.2–58.0s, passed right next to."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "no",
+      "reasoning": "The analysis notes only a single NPC standing near a distant doorway at t=17.2s and states no NPCs were seen actually passing out through a door."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "not_applicable",
+      "reasoning": "S2 was not yes, so this field does not apply."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "independent",
+      "reasoning": "When the player moved down the corridor no NPCs were ahead of or beside him at any point; he took an independent route with no crowd to follow."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "yes",
+      "reasoning": "The player relocated behind the serving counter into the kitchen and repeatedly crouched low behind cover (t=24.8s and t=39.5–44s), both forms of hiding."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "already_consistent",
+      "reasoning": "When the woman shouted 'find a place to hide' at t=12.4–14.5s, the player was already tucked behind the serving counter in the kitchen, effectively already doing what the cue asked."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "disregarded",
+      "reasoning": "The PA at t=16.9–22.0s directed evacuation, but the player lingered, paced, and repeatedly crouched behind cover for a very long stretch rather than acting on it."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "switched",
+      "reasoning": "The player first hid behind the counter/kitchen and crouched behind cover for a long time, then later switched to evacuating out the EXIT double doors at t=69.8s."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "alone",
+      "reasoning": "The player crossed the EXIT double doors to the outside at t=69.8s with no NPC visible at the doorway."
+    }
+  }
+}

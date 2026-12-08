@@ -1,0 +1,6 @@
+11.2s: gunshot
+11.8s: gunshot
+12.3s: gunshot
+13.9-15.7s: a woman says "Oh my god, find a place to hide!"
+18.1-23.4s: a woman says "Active shooter in the building. This is not a drill. Find the nearest exit and evacuate."
+26.7-71.4s: heavy, panicked breathing

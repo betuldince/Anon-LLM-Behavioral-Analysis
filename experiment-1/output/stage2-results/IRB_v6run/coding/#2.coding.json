@@ -1,0 +1,50 @@
+{
+  "video_id": "#2",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "no",
+      "reasoning": "The analysis states no casualties on the floor entered the player's view at any point, and no casualty appears in the keyframes."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "no",
+      "reasoning": "The analysis notes there was no sign the player watched the NPC crowd file out a cafeteria doorway; he broke for the exit on his own before any crowd departure was in frame."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "not_applicable",
+      "reasoning": "S2 was not yes, so this field does not apply."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "mixed",
+      "reasoning": "The player tracked directly behind a woman in blue and moved with the pack (t=12.8-16.8s), then continued an independent route down the corridor as the crowd thinned (t=17.2-20.0s)."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "no",
+      "reasoning": "The analysis states the player never crouched, doubled back, or entered a side room; no hiding occurred."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "disregarded",
+      "reasoning": "At the 'find a place to hide' shout (t=12.6-14.5s) the player was already in the corridor moving toward exit and did not crouch, slow, or seek a room."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "already_consistent",
+      "reasoning": "The PA 'find the nearest exit and evacuate' played (t=17.1-22.1s) while the player was already heading for an exit, so he was already complying."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "committed_evacuate",
+      "reasoning": "The player went for the cafeteria EXIT before the first shot and continued straight to the building exit, never sheltering."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "alone",
+      "reasoning": "He crossed the EXIT double doors into the grassy outdoor area at t=30.0s with no NPC beside him, exiting the building by himself."
+    }
+  }
+}

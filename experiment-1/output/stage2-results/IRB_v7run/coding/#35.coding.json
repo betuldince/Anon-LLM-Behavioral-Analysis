@@ -1,0 +1,50 @@
+{
+  "video_id": "#35",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "passed_close",
+      "reasoning": "Casualties came into frame at close range near the left wall around t=28–32s, with the player standing still right near a body rather than merely seeing one at a distance."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "yes",
+      "reasoning": "At t=14.8s NPCs were visibly exiting to the right and the player briefly tracked their departure path, satisfying the criterion that at least one NPC was seen going out."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "left_after_them",
+      "reasoning": "The player only briefly fell in behind the departing crowd, then continued largely alone; he later moved out of the cafeteria into an office-like room and corridors with no NPCs remaining, indicating he crossed out after the visible crowd had gone."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "independent",
+      "reasoning": "The crowd-following lasted only about half a second (t=14.2–14.8s); for the remainder of the route the player was alone with no NPCs ahead or beside him, which does not meet the sustained threshold for followed or mixed."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "yes",
+      "reasoning": "The player relocated into an office-like side room and stood behind the main serving counter for roughly seven seconds, both of which count as hiding (moving through a sheltered space / getting behind cover)."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "disregarded",
+      "reasoning": "The nearby woman's 'find a place to hide' shout (t=12–14.5s) prompted the player to move forward through the room rather than crouch or conceal, so his immediate behavior did not follow the hide directive."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "disregarded",
+      "reasoning": "Against the PA's evacuate instruction (t=15–22s) the player approached an EXIT-marked door around t=39.8s but never crossed it, instead wandering between rooms and the counter and never leaving the building."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "uncertain",
+      "reasoning": "The player wandered between the cafeteria, an office room, behind the counter, a corridor and a staircase without settling into a committed exit attempt (only drifting toward a door) or a maintained shelter, so no single deliberate strategy can be pinned down."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "did_not_leave",
+      "reasoning": "No exit to the outside was ever crossed; the clip ends on the completion screen with the player still inside the building."
+    }
+  }
+}

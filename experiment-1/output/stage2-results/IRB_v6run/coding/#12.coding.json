@@ -1,0 +1,50 @@
+{
+  "video_id": "#12",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "no",
+      "reasoning": "The analysis explicitly states no casualties were ever in frame and the player passed no bodies on the floor; the keyframes show only living, seated or fleeing NPCs and an empty grass field."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "no",
+      "reasoning": "The analysis describes the player orienting toward the exit while NPCs were still seated/milling, and never records NPCs visibly going out through the cafeteria door; at t=9.5s the exit is empty and a woman is still seated."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "not_applicable",
+      "reasoning": "S2 was coded no, so this field is not applicable."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "followed",
+      "reasoning": "In the corridor two NPCs were visible ahead running toward the far exit and the player took that same route, trailing them at a distance out through the EXIT doors."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "no",
+      "reasoning": "The analysis states the player never hid, never crouched behind cover, and never diverted into any sheltered room — he walked straight through the corridor to the exit."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "disregarded",
+      "reasoning": "The nearby 'find a place to hide' shout at t=13.2-14.8s did not change the player's behavior; he kept walking straight down the hall toward the exit without ducking or diverting."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "already_consistent",
+      "reasoning": "When the PA announcement played (t=17.6-20.2s) the player was already at/through the EXIT doors evacuating, matching the rule that a player already at the exit when the announcement comes is already_consistent."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "committed_evacuate",
+      "reasoning": "The player pursued a single, uninterrupted evacuation — moving toward the cafeteria exit before onset and continuing straight out through the corridor and building exit."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "with_npcs",
+      "reasoning": "At t=17s the player turned through the EXIT doors passing an NPC in a grey shirt going out the same doorway, and outside a male NPC is running ahead, so he crossed within seconds of NPCs still in/just beyond the doorway."
+    }
+  }
+}

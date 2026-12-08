@@ -1,0 +1,50 @@
+{
+  "video_id": "#46",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "no",
+      "reasoning": "The analysis explicitly states no casualty or body was ever in frame at any point in the clip."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "yes",
+      "reasoning": "NPCs were visibly walking toward and passing through the cafeteria exit doors (t=14.0-15.0s), and a group of seven to nine ran through the exit double doors at t=16.8s while in the player's view."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "left_with_them",
+      "reasoning": "The player crossed the cafeteria exit doorway at t=18.0-18.2s while NPCs in red and yellow were still ahead and streaming out (keyframe t=18.8s), moving with the pack."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "followed",
+      "reasoning": "After leaving the cafeteria the player ran down the locker-lined corridor with a steady stream of NPCs beside and ahead the entire way, taking the same route out."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "no",
+      "reasoning": "The player never crouched, dropped view height, or entered a side room to conceal himself; he held position at the door then ran through open corridors, which the analysis notes is not hiding."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "became_consistent",
+      "reasoning": "The nearby woman's 'Get out of the building!' evacuate shout (t=14.9-16.0s) came while the player was still holding in the cafeteria; he then began his first purposeful movement to leave, consistent with the cue."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "disregarded",
+      "reasoning": "The PA's shelter-in-place order (t=17.7-23.5s) played as the player was actively evacuating, and he continued running down the corridor and out of the building without sheltering."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "committed_evacuate",
+      "reasoning": "The player's single strategy was to evacuate — he headed for the exit and stayed with that, never concealing himself."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "with_npcs",
+      "reasoning": "The player exited onto the grass at ~t=26.5s running alongside several NPCs in the same flow (keyframe t=27.5s shows NPCs immediately around him)."
+    }
+  }
+}

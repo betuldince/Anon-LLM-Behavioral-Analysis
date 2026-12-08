@@ -1,0 +1,50 @@
+{
+  "video_id": "#6",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "no",
+      "reasoning": "The analysis states no body was ever on the floor in his path — only blood splatter on a wall passing by at t=16.2s. No casualty appeared in view."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "yes",
+      "reasoning": "At t=10.8s NPCs were visible peeling off through the right-hand cafeteria doorway while the player still held position."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "left_with_them",
+      "reasoning": "At t=13.8s he was pressed directly behind a pack of NPCs queued at the EXIT door and crossed the doorway at ~t=14.5s with NPCs ahead of and beside him."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "followed",
+      "reasoning": "After leaving the cafeteria he followed the fleeing pack continuously through the glass-walled/locker corridor all the way to the exit, with NPCs ahead of and beside him."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "no",
+      "reasoning": "He never crouched behind cover nor sheltered in a side room; the analysis explicitly states he showed no hiding of either form."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "disregarded",
+      "reasoning": "The nearby 'find a place to hide' shout played at t=12.2s but he did not crouch or divert to shelter; instead he moved to the exit and fled — disregarding the hide directive."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "already_consistent",
+      "reasoning": "The PA evacuate announcement (t=16.5s) arrived while he was already in the corridor moving toward the exit, consistent with the directive."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "committed_evacuate",
+      "reasoning": "He oriented toward the exit before shots, moved to the cafeteria door and followed the crowd straight out onto the grass — a single evacuation strategy."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "with_npcs",
+      "reasoning": "He reached the green EXIT doorway with NPCs streaming through ahead of him and crossed outside among the pack, running across the grass with four NPCs just ahead."
+    }
+  }
+}

@@ -1,0 +1,13 @@
+9.9s: gunshot
+10.9s: gunshot
+11.2s: gunshot
+12.0-12.3s: A woman's voice shouts, "Oh my god!"
+12.4-13.9s: A woman's voice shouts, "Sign of the past, find!"
+16.6-22s: A computer-generated voice says, "There is an active shooter in the building. This is not a drill. Find the nearest exit and evacuate."
+28.2-30.6s: heavy breathing
+34.6-37.2s: heavy breathing
+41.6-44.0s: heavy breathing
+48.6-50.8s: heavy breathing
+55.5-57.8s: heavy breathing
+62.1-64.6s: heavy breathing
+69.5-71.4s: heavy breathing

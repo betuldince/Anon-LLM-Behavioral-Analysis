@@ -1,0 +1,34 @@
+{
+  "events": [
+    {
+      "start": 10.02,
+      "end": 10.55,
+      "type": "sound",
+      "description": "gunshots"
+    },
+    {
+      "start": 12.38,
+      "end": 13.0,
+      "type": "speech",
+      "description": "a woman says \"Oh my god, sign a peace to hide\""
+    },
+    {
+      "start": 13.29,
+      "end": 14.5,
+      "type": "sound",
+      "description": "gunshots"
+    },
+    {
+      "start": 16.94,
+      "end": 22.0,
+      "type": "speech",
+      "description": "an active shooter in the building. This is not a drill. Find the nearest exit and evacuate."
+    },
+    {
+      "start": 28.5,
+      "end": 76.8,
+      "type": "sound",
+      "description": "crying"
+    }
+  ]
+}

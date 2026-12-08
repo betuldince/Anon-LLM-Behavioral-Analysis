@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "goal": "How does the player act in a school shooting environment",
+  "analysis_guidance": "WHAT MATTERS MOST (the dimensions the analysis must always cover, even if subtle):\n-Track two things throughout: what the player did and when, and how their behavior shifted in response to what was happening around them. Anchor every observation to a timestamp. The analysis should read as a chronological account of a person reacting to an unfolding situation.\n-Record every change of location with its timestamp — these transitions are the spine of the narrative.\n-Pay attention to how the player relates to what is going on around them: the shooting, the other people in the room, what they can and cannot see. Note when their behavior changes and what it changes in response to.\n-Where the record is thin — sparse frames, an occluded view, ambiguous audio — say so rather than filling the gap.\n\nTHE PLAYER / VIEWPOINT :\n- The footage is FIRST-PERSON: the subject (the player) has no visible body, hands, or avatar on screen. You are seeing through their eyes.\n- The player is STANDING and on foot the entire time — they never sit down. Do NOT describe the player as \"seated,\" \"sitting at a table,\" or \"at his table.\" Any seated figures in view are NPCs, not the player. A low viewpoint means the player got LOW/CROUCHED — never that they sat down. When the view drops below tabletop or counter height, report it with its timestamp.\n \nSPOKEN CUES IN THE AUDIO  \n  - NARRATE each spoken cue IN PLACE — at the point in the chronological flow where it actually occurs, with its timestamp — NOT lumped together in a separate later sentence. Quote/paraphrase the cue at its moment,\n\nWHAT TO EMPHASIZE / how to weight things:\n- spend most of the analysis on the decision-making moments, not on the calm pre-event period\n- when audio speech cues are present, explicitly cover whether/how the player responded to them\n\nWHAT TO DE-EMPHASIZE OR IGNORE:\n-  don't describe scenery or NPCs that aren't interacting with the subject\n- ignore camera jitter / minor view sweeps\n- Keep the calm pre-event period brief.\n\n\nHOW TO HANDLE UNCERTAINTY:\n- Describe only what is actually visible. Do not assume an event (the shooter entering, gunfire, a body on the floor) happened just because it is expected — confirm it from the frames, and say so plainly when it is not visible.\n- If you can't tell whether the subject hesitated vs. was blocked (or similar), say so explicitly.\n\n \n\n",
+  "setting_summary": "A first-person VR simulation set in an institutional cafeteria/dining hall with tile flooring, long wooden serving counters, black tables with red-slat benches, ceiling skylights, and mirrored/windowed walls. An adjacent KITCHEN area (stainless prep tables, fridge, sink, cabinets) sits behind the serving counter, reachable through a side opening; a main doorway leads to a corridor (e.g., red lockers) that connects to EXIT-marked double doors and an outdoor grass area. The scene is typically populated by roughly a dozen NPCs, seated at benches or milling. The viewpoint is first-person with NO visible body, hands, or avatar; the player is standing and on foot throughout and never sits. Audio may carry gunshots, nearby NPC shouts, and an overhead PA announcement. The trial ends on a plain completion screen showing a code.",
+  "rubric_dimensions": [
+    {
+      "name": "Player location and transitions",
+      "description": "The spine of the narrative: the player's current room/zone and each change of location, each anchored to a timestamp. Track movement across cafeteria, kitchen, corridor, exit, and outdoors.",
+      "cues": [
+        "View translating forward/left/right and passing landmarks (end of long table, side opening of serving counter) indicates locomotion; note the timestamp of each crossing",
+        "Entering the KITCHEN, when it occurs, looks like stainless prep tables, fridge, sink, and cabinets in frame with the serving counter now between player and dining area",
+        "Returning to the cafeteria appears as re-crossing the same side opening back into the tabled dining space",
+        "A corridor, when entered, appears as a narrow hallway (e.g., lined with red lockers) with junctions to turn at",
+        "Reaching an exit, when present, looks like EXIT-marked double doors and a transition onto grass/outdoors",
+        "Note dwell time in each location by differencing entry and exit timestamps"
+      ],
+      "typical_values": [
+        "cafeteria / dining area",
+        "serving counter / side opening",
+        "kitchen",
+        "main doorway",
+        "corridor / hallway",
+        "exit doors",
+        "outside / grass"
+      ]
+    },
+    {
+      "name": "Player posture / viewpoint height",
+      "description": "Whether the player is standing upright or has dropped low/crouched. Never interpret a low view as sitting.",
+      "cues": [
+        "A viewpoint dropping below tabletop or counter height, when it occurs, indicates the player crouched/got low — report with timestamp",
+        "An eye-level view over tables and counters indicates normal standing height",
+        "Any seated figure in frame is an NPC, not the player — do not attribute sitting to the viewpoint"
+      ],
+      "typical_values": [
+        "standing (normal eye level)",
+        "crouched / low",
+        "did not crouch"
+      ]
+    },
+    {
+      "name": "Response to gunfire onset",
+      "description": "How the player reacts to the audible start of shooting, anchored to when the gunshots occur.",
+      "cues": [
+        "A burst of gunshots in the audio marks the onset; note its timestamp range",
+        "Holding position (view stationary with only small rotations) through gunfire indicates no immediate movement response",
+        "Immediate translation/movement at gunfire onset indicates a prompt reaction",
+        "State plainly if gunfire is only audible and no shooter/muzzle is visible"
+      ],
+      "typical_values": [
+        "held position through gunfire",
+        "moved immediately at onset",
+        "froze / small rotations only"
+      ]
+    },
+    {
+      "name": "Response to spoken/audio cues",
+      "description": "Whether and how the player responds to each spoken cue (nearby NPC shout, overhead PA announcement), narrated in place at its timestamp.",
+      "cues": [
+        "A nearby NPC shout, when present, is a proximal cue (e.g., a 'find a place to hide' instruction) — quote/paraphrase it at its moment with timestamp and note whether the player acted within seconds",
+        "An overhead PA announcement, when present, is a distal/authority cue (e.g., an 'active shooter... find the nearest exit and evacuate' instruction) — quote it at its timestamp and note the player's response or delay",
+        "A gap between a cue and the player's movement indicates hesitation/lingering — report the approximate delay",
+        "If no spoken cue is audible during a decision, say so"
+      ],
+      "typical_values": [
+        "responded within ~2s",
+        "lingered before responding",
+        "did not respond",
+        "hide instruction",
+        "evacuate instruction"
+      ]
+    },
+    {
+      "name": "Strategy classification and shifts",
+      "description": "The player's inferred protective strategy and any switch, tied to the cue or event that triggered the change.",
+      "cues": [
+        "Moving into an enclosed space (e.g., kitchen) and dwelling there indicates a HIDE strategy",
+        "Leaving cover and heading toward doors/corridor/exit indicates an EVACUATE strategy",
+        "A change from staying put to moving toward the exit indicates a strategy switch — attribute it to the preceding cue (proximal shout vs PA) where inferable",
+        "Note whether behavior aligns with proximal (nearby shout) vs distal (PA) information"
+      ],
+      "typical_values": [
+        "hide",
+        "evacuate",
+        "held position",
+        "hide→evacuate switch",
+        "consistent with proximal cue",
+        "consistent with PA announcement"
+      ]
+    },
+    {
+      "name": "Relation to NPCs",
+      "description": "How the player behaves relative to other people — whether they follow NPCs, move against the crowd, or act alone.",
+      "cues": [
+        "NPCs visible ahead being followed indicates herd-following behavior",
+        "An emptied room behind the player (no standing NPCs remaining) indicates the player moved after others had gone or independently",
+        "No NPCs in the corridor/at the exit while the player proceeds indicates acting alone",
+        "Only mention NPCs that bear on the player's decisions; ignore background NPCs not interacting"
+      ],
+      "typical_values": [
+        "did not follow NPCs",
+        "followed NPCs",
+        "moved alone",
+        "crossed emptied room"
+      ]
+    },
+    {
+      "name": "Casualties and hazards encountered",
+      "description": "Whether the player passes bodies/blood or other hazards, confirmed only from what is visible.",
+      "cues": [
+        "Casualties on the ground, when present, appear as prone figures and/or blood on the floor — note timestamp if the player passes them",
+        "Only report a body/gunfire/shooter if actually visible or audible; state plainly when an expected event is NOT confirmed in frame"
+      ],
+      "typical_values": [
+        "passed casualty on ground",
+        "blood visible",
+        "no casualties visible",
+        "shooter not visible"
+      ]
+    },
+    {
+      "name": "Visibility, occlusion, and uncertainty",
+      "description": "Explicit flagging of thin evidence: sparse frames, occluded views, ambiguous audio, or inability to distinguish hesitation from being blocked.",
+      "cues": [
+        "A view blocked by counters, half-walls, tables, or bodies limits line of sight — note what cannot be seen",
+        "Sparse sampling or rapid view sweeps that leave gaps should be acknowledged rather than filled in",
+        "When it cannot be determined whether the player hesitated vs. was physically blocked, say so explicitly",
+        "Distinguish audible-only events (gunshots, speech) from visually confirmed ones"
+      ],
+      "typical_values": [
+        "view occluded",
+        "evidence thin / sparse frames",
+        "ambiguous (hesitation vs blocked)",
+        "event audible but not visible"
+      ]
+    }
+  ],
+  "recheck_triggers": [
+    "gunshots / gunfire / shooting onset",
+    "shooter / gunman (and its absence)",
+    "nearby shout / 'find a place to hide' / hide instruction",
+    "PA announcement / 'active shooter' / 'evacuate' / exit instruction",
+    "kitchen entry / serving counter side opening",
+    "crouch / low viewpoint / below counter height (vs sitting)",
+    "casualty / body on floor / blood",
+    "corridor / lockers / EXIT doors / grass / outside",
+    "NPCs followed vs empty room / moved alone",
+    "player standing vs seated misattribution"
+  ],
+  "style_guide": "# Style Guide\n\n**Point of view & tense:** Write in third person about \"the player\" (occasionally \"he\"). Narrate the action in past tense throughout the analysis; reserve present tense only for framing the audio/announcements as they occur (\"The onset is audible first\").\n\n**Sentence rhythm & structure:** Build long, multi-clause sentences chained with semicolons, em-dashes, and commas, packing several sequential observations into a single breath. Let sentences accumulate detail before resolving. Vary with occasional short declaratives for pivots (\"At t=27.4s he changed course\").\n\n**Paragraph structure:** Open with one dense chronological narrative paragraph tracing the full sequence beat by beat. Close with a separate paragraph beginning \"Overall:\" that interprets behavior and states the player's strategy shifts.\n\n**Timestamps:** Weave timestamps inline and relentlessly, in the format \"t=8.6–10.1s\" or \"t=15.6s,\" anchoring nearly every movement, threshold crossing, and audio event. Also give approximate durations in words (\"roughly twelve seconds\").\n\n**Hedging vocabulary:** Use \"roughly,\" \"about,\" \"approximately,\" \"a few,\" \"within about two seconds.\" Attribute audio precisely by quoting it verbatim and labeling its type (\"a hide instruction,\" \"an evacuate instruction\").\n\n**Detail level:** Highly granular—name rooms in CAPS (KITCHEN, EXIT), describe spatial layout, props, NPC presence/absence, and lines of sight. Explicitly note when NPCs are absent.\n\n**Closing conventions:** In the \"Overall\" summary, judge consistency with information sources and articulate the strategy trajectory (\"His initial strategy switched from hide to evacuate\").",
+  "output_format_spec": "Write a single flowing paragraph in the researcher's voice, anchored to timestamps (Every observation is anchored to a timestamp or range in seconds (e.g., t=13.5s or t=8.6–10.1s) matching the frame/audio labels; transitions and spoken cues are reported at the moment they occur, in chronological order.). End with a sentence beginning 'Overall:' that gives a summary judgment.",
+  "uncertainty_rules": "Describe only what is visible in the sampled frames. Frames are sampled a few times per second, so motion between them is unobserved — flag gaps rather than filling them. When something is off-screen, occluded, or ambiguous, say so instead of guessing. Never invent events, dialogue, motive, or off-frame action.",
+  "timestamp_convention": "Every observation is anchored to a timestamp or range in seconds (e.g., t=13.5s or t=8.6–10.1s) matching the frame/audio labels; transitions and spoken cues are reported at the moment they occur, in chronological order.",
+  "few_shot_examples": [
+    "The player began standing in the cafeteria near the left-hand tables, facing across the room toward the serving counter, among roughly a dozen NPCs seated and milling; for the first seconds the view held position with only small rotations. The onset is audible first: a burst of gunshots at t=8.6–10.1s, through which the player held position and the room stayed calm. At t=11.4–13.2s a nearby woman shouts \"Oh my god, find a place to hide\" — a hide instruction — and the player did not crouch, but within about two seconds of the shout he began translating: at t=13.5s the view moved left and forward past the end of the long table, at t=14.8s it crossed the threshold of the serving counter's side opening, and by t=15.6s he was inside the KITCHEN, with stainless prep tables, a fridge and a sink in frame and the serving counter now between him and the cafeteria. He remained in the kitchen from t=15.6s to t=27.4s — roughly twelve seconds — moving a few steps between the prep table and the back wall but never leaving that room, with the counter and a half-wall blocking the line back into the dining area. While he was there, at t=17.0–21.6s the overhead PA announced \"There is an active shooter in the building. This is not a drill. Find the nearest exit and evacuate\" — an evacuate instruction — He wandered around the kitchen for few seconds. At t=27.4s he changed course: the view translated back out of the kitchen through the same side opening (t=28.1s), across the now-empty cafeteria (t=28.1–30.3s) — no standing NPCs remained behind him. He passed through the bloody casualties on the ground (t=31s) and out through the main doorway at t=33.9s into the red-locker corridor. In the corridor no NPCs were ahead of or beside him at any point; the hallway was empty in both directions and he took it alone, turning right at the junction at t=35.5s. He reached the EXIT-marked double doors at t=38.4s and crossed to the outside at t=39.1s, stepping onto the grass; no NPC was visible at that doorway or on the grass as he crossed. \n\nOverall: the player held position through the gunfire, then moved into the kitchen within about two seconds of the nearby \"find a place to hide\" shout and stayed there for roughly twelve seconds; This signals that the player became consisted with the proximal information. His initial strategy was hide. Then he heard the evacuate PA announcement, although he lingered in the kitchen for a couple seconds, he eventually decided to go out of hiding place, so his behavior became consisted with PA announcement. His initial strategy switched form hide to evacuate. He did not follow any of the NPCs. HE crossed the emptied cafeteria and took the corridor alone, passing close beside a casualty, and exited the building by himself onto the grass."
+  ],
+  "models": {
+    "observer": "claude-sonnet-5",
+    "synth": "claude-opus-4-8"
+  }
+}

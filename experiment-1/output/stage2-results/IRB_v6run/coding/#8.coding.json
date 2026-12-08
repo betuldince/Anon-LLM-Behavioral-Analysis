@@ -1,0 +1,50 @@
+{
+  "video_id": "#8",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "passed_close",
+      "reasoning": "The player saw casualties at a distance around t=26.0s and then at t=31.8s passed directly beside a large pool of blood and a body at close range."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "yes",
+      "reasoning": "NPCs are seen exiting through the right-side doorway at roughly t=17.0s while the player continued after them."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "left_after_them",
+      "reasoning": "The player followed the pack but lingered many seconds among casualties; by the time he crossed out the cafeteria had emptied and the last NPC had gone."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "independent",
+      "reasoning": "After the crowd left, the player lingered and then moved toward the EXIT doors with no NPC in view along the route, exiting alone."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "no",
+      "reasoning": "The player never crouched behind cover or entered a kitchen, stairwell, or other room; he stayed in the open dining area throughout."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "disregarded",
+      "reasoning": "When the woman shouted 'Find a place to hide!' at t=12.3s, the player never crouched or sought cover, instead moving with the fleeing crowd toward the exit."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "already_consistent",
+      "reasoning": "The evacuate PA played at t=16.5s while the player was already moving toward the exit door, matching the direction he was already taking."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "committed_evacuate",
+      "reasoning": "The player's strategy was evacuation throughout — he moved toward and out the exit and never sheltered or hid."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "alone",
+      "reasoning": "The player crossed through the EXIT double doors onto the grass at ~t=45s with no NPC at the doorway or on the grass, well after the last NPC had gone."
+    }
+  }
+}

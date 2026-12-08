@@ -1,0 +1,50 @@
+{
+  "video_id": "#31",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "seen_at_distance",
+      "reasoning": "Casualties dropped in close view inside the cafeteria (woman in blue tank top, bodies on the floor), but the player held position and the view never passed directly over them, so they were seen but not approached."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "yes",
+      "reasoning": "NPCs were drifting toward and running out the EXIT doors, and the player moved through the doorway with a cluster of fleeing NPCs visibly running ahead into the corridor."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "left_with_them",
+      "reasoning": "The player crossed out of the cafeteria at t~14.8s with a cluster of NPCs still visibly running ahead through the doorway, placing him directly behind the pack."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "followed",
+      "reasoning": "In the corridor the player was directly behind a dark-haired NPC with the fleeing pack ahead and to both sides the full length of the hallway, taking the same route out."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "no",
+      "reasoning": "No hiding room was entered and the player stayed standing throughout; the brief low view at t=13.8s under a table was incidental during movement, not deliberate sheltering behind cover."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "disregarded",
+      "reasoning": "The nearby woman shouted 'find a place to hide' at t=11.2-14.5s, but the player did not crouch or seek concealment; he instead broke into an evacuation, never becoming consistent with the hide cue."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "already_consistent",
+      "reasoning": "The PA's evacuate announcement (t=16.3s) arrived while the player was already in the corridor beyond the cafeteria moving with the crowd toward the exit."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "committed_evacuate",
+      "reasoning": "The player pursued an exit route throughout — cafeteria door, full corridor, and building exit — with no episode of sheltering."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "with_npcs",
+      "reasoning": "The player ran through the final EXIT door with NPCs just ahead and emerged onto the grass still trailing the same cluster of fleeing students."
+    }
+  }
+}

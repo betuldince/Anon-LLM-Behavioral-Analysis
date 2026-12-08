@@ -1,0 +1,50 @@
+{
+  "video_id": "#18",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "no",
+      "reasoning": "The analysis notes red particle 'blood' on a wall but explicitly states no bodies were on the floor at any point, so the player encountered no casualties."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "yes",
+      "reasoning": "At t=14.8–15.0s NPCs were visibly streaming out through the EXIT-marked cafeteria door ahead of the player."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "left_with_them",
+      "reasoning": "The player crossed the EXIT threshold at about t=15.2s while NPCs were still streaming out ahead of him — leaving with the crowd."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "followed",
+      "reasoning": "A man in red shirt ran just ahead at t=16.0s and the player trailed multiple NPCs down the same single-file locker-lined hallway for most of the route."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "yes",
+      "reasoning": "The player stepped into and stood briefly in an empty side classroom around t=28–29.8s, a sheltered room other than the cafeteria, which counts as hiding."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "disregarded",
+      "reasoning": "The nearby woman shouted 'find a place to hide' at t=12.8–14.5s, but the player instead ran with the fleeing crowd out the exit rather than seeking cover."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "already_consistent",
+      "reasoning": "The PA evacuate order played at t=16.5–22.0s, after the player was already in the corridor moving toward the exit."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "committed_evacuate",
+      "reasoning": "The player consistently moved toward and through exits; the brief classroom pause was incidental to an overall evacuation effort ending outside."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "alone",
+      "reasoning": "He crossed the grey double doors onto the grass at t=43.8s with only a single NPC visible far off walking away, no NPCs in or at the doorway as he crossed."
+    }
+  }
+}

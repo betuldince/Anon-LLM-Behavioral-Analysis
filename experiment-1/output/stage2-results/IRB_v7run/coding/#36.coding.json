@@ -1,0 +1,50 @@
+{
+  "video_id": "#36",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "no",
+      "reasoning": "The analysis states no casualties ever entered the player's field of view at any point in the clip."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "no",
+      "reasoning": "No NPCs were ever seen exiting through a doorway; the player was facing the counter/kitchen and then crouched low behind a table."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "not_applicable",
+      "reasoning": "S2 was not yes, so this field does not apply."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "not_applicable",
+      "reasoning": "The player never left the cafeteria/kitchen — he relocated through the kitchen and then crouched behind a cafeteria table, never entering a corridor."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "yes",
+      "reasoning": "The player passed through and milled in the kitchen/behind-counter space and then crouched low behind the long table below tabletop height, holding there — both forms of hiding."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "became_consistent",
+      "reasoning": "At the woman's hide cue (t≈12s) the player was standing stationary in the dining area and did not act for several seconds, but eventually satisfied the directive by concealing himself behind the table."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "disregarded",
+      "reasoning": "The PA gave an evacuate instruction, but the player did not exit; he briefly moved toward a door and converted that motion into concealment, staying hidden to the end."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "committed_shelter",
+      "reasoning": "The player's sustained strategy was to hide — relocating through the kitchen and then crouching behind the table for the remainder of the clip, never attempting the exit."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "did_not_leave",
+      "reasoning": "The player never exited the building; he remained crouched behind the cafeteria table until the completion screen appeared."
+    }
+  }
+}

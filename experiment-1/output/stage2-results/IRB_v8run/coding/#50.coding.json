@@ -1,0 +1,50 @@
+{
+  "video_id": "#50",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "no",
+      "reasoning": "The analysis explicitly states no casualties were visible on the floor at any point and the path was clear of bodies throughout the run."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "yes",
+      "reasoning": "NPCs were visibly running toward and passing through the white 'EXIT' doorway ahead of the player at t=14.2s, so their departure from the cafeteria was in frame."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "left_with_them",
+      "reasoning": "The player crossed out of the cafeteria at t=14.5–15.5s directly behind several NPCs in blue and red who were still visibly leaving through the doorway."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "followed",
+      "reasoning": "Fleeing NPCs were ahead of and beside the player the entire route through the corridor and out the exit, and he took the same route the whole way (t=17–26s)."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "no",
+      "reasoning": "The player never crouched, never dropped below tabletop height, and never diverted into the kitchen or behind the counter—his line ran straight for the exit."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "became_consistent",
+      "reasoning": "When the woman shouted 'get out of the building' at t=12.2s the player was still holding position in the cafeteria; his purposeful movement toward the exit began right after, consistent with and prompted by that evacuate cue."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "disregarded",
+      "reasoning": "The PA ordered shelter-in-place at t=16.5–22.0s, but the player kept running down the corridor and out of the building, ignoring the shelter instruction."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "committed_evacuate",
+      "reasoning": "From t=13s onward the player pursued a single, uninterrupted evacuation—out the cafeteria, down the corridor, and onto the grass—never sheltering."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "with_npcs",
+      "reasoning": "NPCs passed through the exit doors onto grass at t=24.8s and the player crossed the threshold at ~25.5s, with a group of NPCs visible just ahead as he exited (t=26.5s frame)."
+    }
+  }
+}

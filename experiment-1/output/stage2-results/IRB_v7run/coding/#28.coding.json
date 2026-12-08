@@ -1,0 +1,50 @@
+{
+  "video_id": "#28",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "passed_close",
+      "reasoning": "Casualties first became visible under the tables at a distance around t=35.8s, and the player then walked directly beside those bodies at t=37.5s and passed a further dark casualty shape at t=40.2s without stopping."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "no",
+      "reasoning": "The analysis states the player never had NPCs going out a doorway in view; his early move took him behind the counter into the kitchen and away from the cafeteria door."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "not_applicable",
+      "reasoning": "S2 was not yes — the player never saw the NPC crowd leaving through the cafeteria door."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "independent",
+      "reasoning": "The player took an independent route through the kitchen and corridors with no NPCs ahead of or beside him anywhere along the way."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "yes",
+      "reasoning": "The player relocated through and paused in the kitchen and a windowed corridor — spaces other than the cafeteria — which counts as hiding by the codebook definition."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "disregarded",
+      "reasoning": "When the nearby 'find a place to hide' shout played at t=13.1–15.7s the player was momentarily holding in the kitchen but neither crouched nor settled into cover, instead pressing on toward the corridor, so the hide cue did not affect his behavior."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "already_consistent",
+      "reasoning": "When the PA's evacuate instruction played at t=17.6–22.8s the player was already in the corridor beyond the cafeteria moving toward exits, matching the already-in-corridor condition for an evacuate announcement."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "committed_evacuate",
+      "reasoning": "The player consistently moved toward and eventually through the EXIT doors onto the grass; his kitchen/corridor transits were en route rather than deliberate settled sheltering."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "alone",
+      "reasoning": "The player crossed through the EXIT onto the grassy field at t=49.8–51.2s with no NPCs visible exiting anywhere in view."
+    }
+  }
+}

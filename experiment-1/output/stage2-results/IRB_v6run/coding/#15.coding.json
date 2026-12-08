@@ -1,0 +1,50 @@
+{
+  "video_id": "#15",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "no",
+      "reasoning": "The analysis states no casualties ever entered the field of view at any point; the player stayed behind the kitchen counter facing fixtures."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "no",
+      "reasoning": "The player was behind the serving counter with his back to the room and never had NPCs visibly going out through any doorway in frame."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "not_applicable",
+      "reasoning": "S2 was not yes, so this field does not apply."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "not_applicable",
+      "reasoning": "The player never left the cafeteria/kitchen; he relocated behind the serving counter and stayed there for the entire clip."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "yes",
+      "reasoning": "Within about two seconds of the hide shout the player crossed to the kitchen side, dropped into a crouch behind the serving counter, and held that concealed position — both relocating to another space and crouching behind cover."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "became_consistent",
+      "reasoning": "At the moment of the 'find a place to hide' shout (t=12.4-14.3s) the player was still in the dining area; within ~2s he relocated behind the counter and crouched, so his behavior became consistent with the hide directive."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "disregarded",
+      "reasoning": "The PA evacuate announcement played at t=17.3-22.2s while the player was crouched behind the counter, and he never translated toward any door — he stayed hidden the entire clip, disregarding the evacuate cue."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "committed_shelter",
+      "reasoning": "The player concealed himself behind the kitchen counter and remained hidden through the end of the clip without ever attempting to evacuate."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "did_not_leave",
+      "reasoning": "The player never crossed any exit; the clip ends with him still crouched behind the kitchen counter before the completion screen appears."
+    }
+  }
+}

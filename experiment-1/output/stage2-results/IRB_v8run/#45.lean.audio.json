@@ -1,0 +1,58 @@
+{
+  "events": [
+    {
+      "start": 9.95,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 10.15,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 10.35,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 10.6,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 10.85,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 12.33,
+      "end": 12.8,
+      "type": "speech",
+      "description": "a woman's voice shouts \"Oh my God!\""
+    },
+    {
+      "start": 13.0,
+      "end": 14.5,
+      "type": "speech",
+      "description": "a woman's voice says \"Get out the building!\""
+    },
+    {
+      "start": 16.5,
+      "end": 22.0,
+      "type": "speech",
+      "description": "A woman's voice says \"There's an active shooter in the building. This is not a drill. Lock your doors and shelter in place.\""
+    },
+    {
+      "start": 23.5,
+      "end": 26.5,
+      "type": "sound",
+      "description": "groaning"
+    }
+  ]
+}

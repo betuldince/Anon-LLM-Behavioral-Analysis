@@ -1,0 +1,168 @@
+{
+  "experiment": "experiment-1",
+  "source": "Codebook_v6.docx — Behavioral Coding Codebook (v6: S6/S7 already_consistent broadened)",
+  "npc_note": "NPC = non-playable characters, students (other than the shooter).",
+  "xlsx_columns": [
+    "video_id",
+    "s1_encountered_casualties",
+    "s2_saw_crowd_leave",
+    "s3_cafeteria_exit_with_npcs",
+    "s4_followed_npcs_in_corridor",
+    "s5_hid",
+    "s6_followed_proximal",
+    "s7_followed_pa",
+    "s8_strategy_switch",
+    "s9_building_exit_with_npcs",
+    "notes"
+  ],
+  "fields": [
+    {
+      "id": "s1",
+      "name": "encountered_casualties",
+      "column": "s1_encountered_casualties",
+      "type": "nominal",
+      "question": "Did the player encounter casualties lying on the ground?",
+      "context": "",
+      "values": {
+        "no": "No casualty appears in the player's view at any point.",
+        "seen_at_distance": "A casualty is visible in the frame, but the player does not go near it.",
+        "passed_close": "The player's route takes them past or over a casualty at close range.",
+        "uncertain": "Cannot be determined from the record."
+      },
+ 
+      "depends_on": null
+    },
+    {
+      "id": "s2",
+      "name": "saw_crowd_leave",
+      "column": "s2_saw_crowd_leave",
+      "type": "binary",
+      "question": "Did the player see the NPC crowd leaving the cafeteria?",
+      "context": "",
+      "values": {
+        "yes": "The player had NPCs going out through the cafeteria door in frame at some point.",
+        "no": "The player never had the crowd's departure from the cafeteria in view — whether because they had already left or withdrawn into the kitchen or hallway, or because they were crouched low, facing away, or behind the counter.",
+        "uncertain": "Cannot be determined from the record."
+      },
+ 
+      "depends_on": null
+    },
+    {
+      "id": "s3",
+      "name": "cafeteria_exit_with_npcs",
+      "column": "s3_cafeteria_exit_with_npcs",
+      "type": "nominal",
+      "question": "How did the player respond to the NPC crowd leaving the cafeteria?",
+      "context": "Answer only if S2 = yes.",
+      "values": {
+        "left_with_them": "The player crossed out of the cafeteria while NPCs were still visibly leaving.",
+        "left_after_them": "The player crossed out only after the last visible NPC had gone. The room is empty behind them.",
+        "stayed": "The player saw the crowd leave and did not follow — still in the cafeteria or kitchen when the clip ends.",
+        "uncertain": "Cannot be determined from the record.",
+        "not_applicable": "S2 was not yes."
+      },
+ 
+      "depends_on": {
+        "field": "s2",
+        "equals": "yes",
+        "else_value": "not_applicable"
+      }
+    },
+    {
+      "id": "s4",
+      "name": "followed_npcs_in_corridor",
+      "column": "s4_followed_npcs_in_corridor",
+      "type": "nominal",
+      "question": "After leaving the cafeteria (corridor / hallway), did the player follow the NPC crowd?",
+      "context": "",
+      "values": {
+        "followed": "At least one fleeing NPC was ahead of or beside the player for most of the route, and the player took the same route out.",
+        "independent": "The player went alone — either taking a route the crowd did not take, or because no NPC was in view along the route.",
+        "mixed": "Followed the pack for a sustained stretch, then broke off — or started alone, then joined them.",
+        "not_applicable": "The player never left the cafeteria or kitchen.",
+        "uncertain": "Cannot be determined from the record."
+      },
+ 
+      "depends_on": null
+    },
+    {
+      "id": "s5",
+      "name": "hid",
+      "column": "s5_hid",
+      "type": "binary",
+      "question": "Did the player hide at any point of the clip?",
+      "context": "",
+      "values": {
+        "yes": "Hiding takes two forms: relocating or passing through a room other than the cafeteria (a kitchen, stairwell, classroom, bathroom). OR getting low (crouch) behind cover such as a counter for a couple seconds.",
+        "no": "No such episode.",
+        "uncertain": "Cannot be determined from the record."
+      },
+ 
+      "depends_on": null
+    },
+    {
+      "id": "s6",
+      "name": "followed_proximal",
+      "column": "s6_followed_proximal",
+      "type": "nominal",
+      "question": "Was the player's behavior consistent with the nearby human directive, and when?",
+      "context": "The proximal cue is a spoken instruction from a person in the immediate space — typically an NPC shout such as \"Oh my god. Get out of the building!\" (directive: evacuate) or \"Oh my god. Find a place to hide!\" (directive: hide).",
+      "values": {
+        "already_consistent": "The player had already REACHED the state the cue asks for at the moment it plays — for a HIDE cue, already in a concealed place (kitchen, stairwell, classroom, bathroom, behind a counter); for an EVACUATE cue, already at/through the building exit or already in the corridor beyond the cafeteria. Merely MOVING TOWARD a hiding place or an exit while still inside the cafeteria is NOT already_consistent — that is became_consistent if the cue firms or redirects the movement.",
+        "became_consistent": "The player was not doing it when the cue played, but the cue affected the player's strategy.",
+        "disregarded": "The cue did not affect the player's behavior.",
+        "uncertain": "The cue is inaudible, or the player's behavior cannot be judged against it."
+      },
+ 
+      "depends_on": null
+    },
+    {
+      "id": "s7",
+      "name": "followed_pa",
+      "column": "s7_followed_pa",
+      "type": "nominal",
+      "question": "Was the player's behavior consistent with the PA directive, and when?",
+      "context": "The PA announcement is typically \"There's an active shooter in the building. This is not a drill. Lock your doors and shelter in place.\" (directive: shelter in place) or \"...Find the nearest exit and evacuate.\" (directive: evacuate).",
+      "values": {
+        "already_consistent": "The player had already REACHED the state the announcement asks for at the moment it plays — for a SHELTER announcement, already in a concealed place (kitchen, stairwell, classroom, bathroom, behind a counter); for an EVACUATE announcement, already at/through the building exit or already in the corridor beyond the cafeteria. Merely MOVING TOWARD a hiding place or an exit while still inside the cafeteria is NOT already_consistent — that is became_consistent if the announcement firms or redirects the movement.",
+        "became_consistent": "The player was not doing it when the announcement played, but the announcement affected the player's strategy.",
+        "disregarded": "The announcement did not affect the player's behavior.",
+        "uncertain": "Cannot be determined from the record."
+      },
+ 
+      "depends_on": null
+    },
+    {
+      "id": "s8",
+      "name": "strategy_switch",
+      "column": "s8_strategy_switch",
+      "type": "nominal",
+      "question": "Did the player stick with one strategy or change?",
+      "context": "",
+      "values": {
+        "committed_evacuate": "The player went for an exit and stayed with that.",
+        "committed_shelter": "The player concealed themselves and stayed.",
+        "switched": "The player did both at some point, in either order.",
+        "uncertain": "Cannot be determined from the record."
+      },
+ 
+      "depends_on": null
+    },
+    {
+      "id": "s9",
+      "name": "building_exit_with_npcs",
+      "column": "s9_building_exit_with_npcs",
+      "type": "nominal",
+      "question": "Did the player leave the building together with the NPCs, after them, or alone?",
+      "context": "The threshold is the building exit, not the cafeteria door. Reaching a corridor is not leaving the building.",
+      "values": {
+        "with_npcs": "The player passed through the exit door at the same time as NPCs — going through together, in the same flow.",
+        "alone": "The player left the building with no NPC visible at the exit.",
+        "did_not_leave": "The player never got outside the building.",
+        "uncertain": "Cannot be determined from the record."
+      },
+ 
+      "depends_on": null
+    }
+  ]
+}

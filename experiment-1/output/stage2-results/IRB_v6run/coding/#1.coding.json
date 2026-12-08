@@ -1,0 +1,50 @@
+{
+  "video_id": "#1",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "no",
+      "reasoning": "The only ambiguous dark shape at t=25s reads as an object/debris on the counter, and the analysis states no clear casualty entered the field of view at any point."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "no",
+      "reasoning": "A few NPCs only appeared to move toward the exit door at t=8s before the player turned away; they were not visibly seen going out through the doorway."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "not_applicable",
+      "reasoning": "S2 was not yes, so this field does not apply."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "not_applicable",
+      "reasoning": "The player never left the cafeteria or kitchen — they sheltered in place and took no corridor."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "yes",
+      "reasoning": "The player crouched low behind the serving counter and under tables, and relocated into the kitchen (a non-cafeteria space), both forms of hiding sustained through the clip."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "already_consistent",
+      "reasoning": "When the nearby 'find a place to hide' shout played at 11.2-13.9s, the player was already low behind cover and stayed low through it."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "disregarded",
+      "reasoning": "The PA at 15.7-20.9s instructed to find the nearest exit and evacuate, but the player continued crouching and moved into the kitchen to shelter rather than head for a door."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "committed_shelter",
+      "reasoning": "The player concealed themselves low behind cover and in the kitchen from the outset and remained sheltering to the end, never attempting to evacuate."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "did_not_leave",
+      "reasoning": "The player never exited the building, ending the clip crouched in hiding when the completion screen appeared."
+    }
+  }
+}

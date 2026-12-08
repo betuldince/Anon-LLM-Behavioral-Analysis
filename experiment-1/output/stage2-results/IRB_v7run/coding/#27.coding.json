@@ -1,0 +1,50 @@
+{
+  "video_id": "#27",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "no",
+      "reasoning": "The analysis explicitly states no casualties or bodies were ever visible on the floor at any point, neither in the cafeteria nor along the corridor."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "yes",
+      "reasoning": "By t=17.0s NPCs were visibly passing out through the door marked EXIT on the right wall, and the player followed the same path."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "left_with_them",
+      "reasoning": "The player crossed the cafeteria threshold at ~t=17.8-18.0s while NPCs were still visibly passing out through the EXIT door, moving with the fleeing pack."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "followed",
+      "reasoning": "The player took the same route as the fleeing crowd through the corridor, with NPCs ahead of and around him for most of the route out to the grass."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "no",
+      "reasoning": "The player never crouched behind cover, never went below tabletop height, and never diverted into a kitchen, stairwell, or side room; he stayed upright moving through the cafeteria and corridor."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "disregarded",
+      "reasoning": "The nearby woman shouted 'find a place to hide,' but the player never crouched or sought cover; he moved off with the fleeing crowd toward the exit instead, disregarding the hide cue."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "already_consistent",
+      "reasoning": "The PA evacuate announcement began at t=18.1s, by which point the player was already in the corridor beyond the cafeteria moving toward the exit."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "committed_evacuate",
+      "reasoning": "The player pursued evacuation throughout, following the crowd out the cafeteria, through the corridor, and out onto the grass, never sheltering."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "with_npcs",
+      "reasoning": "The player followed the NPCs out through the exit doorway into the grassy area at ~t=29.0-29.5s, with another figure just ahead of him in the same flow."
+    }
+  }
+}

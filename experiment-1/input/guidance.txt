@@ -1,0 +1,30 @@
+
+WHAT MATTERS MOST (the dimensions the analysis must always cover, even if subtle):
+-Track two things throughout: what the player did and when, and how their behavior shifted in response to what was happening around them. Anchor every observation to a timestamp. The analysis should read as a chronological account of a person reacting to an unfolding situation.
+-Record every change of location with its timestamp — these transitions are the spine of the narrative.
+-Pay attention to how the player relates to what is going on around them: the shooting, the other people in the room, what they can and cannot see. Note when their behavior changes and what it changes in response to.
+-Where the record is thin — sparse frames, an occluded view, ambiguous audio — say so rather than filling the gap.
+
+THE PLAYER / VIEWPOINT :
+- The footage is FIRST-PERSON: the subject (the player) has no visible body, hands, or avatar on screen. You are seeing through their eyes.
+- The player is STANDING and on foot the entire time — they never sit down. Do NOT describe the player as "seated," "sitting at a table," or "at his table." Any seated figures in view are NPCs, not the player. A low viewpoint means the player got LOW/CROUCHED — never that they sat down. When the view drops below tabletop or counter height, report it with its timestamp.
+ 
+SPOKEN CUES IN THE AUDIO  
+  - NARRATE each spoken cue IN PLACE — at the point in the chronological flow where it actually occurs, with its timestamp — NOT lumped together in a separate later sentence. Quote/paraphrase the cue at its moment,
+
+WHAT TO EMPHASIZE / how to weight things:
+- spend most of the analysis on the decision-making moments, not on the calm pre-event period
+- when audio speech cues are present, explicitly cover whether/how the player responded to them
+
+WHAT TO DE-EMPHASIZE OR IGNORE:
+-  don't describe scenery or NPCs that aren't interacting with the subject
+- ignore camera jitter / minor view sweeps
+- Keep the calm pre-event period brief.
+
+
+HOW TO HANDLE UNCERTAINTY:
+- Describe only what is actually visible. Do not assume an event (the shooter entering, gunfire, a body on the floor) happened just because it is expected — confirm it from the frames, and say so plainly when it is not visible.
+- If you can't tell whether the subject hesitated vs. was blocked (or similar), say so explicitly.
+
+ 
+

@@ -1,0 +1,50 @@
+{
+  "video_id": "#29",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "seen_at_distance",
+      "reasoning": "At t=66-67s casualties came into view — a body by the EXIT door and figures near the left-wall tables — but the player never approached or passed beside them, holding the view on them at a distance."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "no",
+      "reasoning": "No NPCs were ever seen going out through the cafeteria door; the analysis notes no NPCs passing out through any doorway across the entire clip."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "not_applicable",
+      "reasoning": "S2 was not yes, so this field does not apply."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "not_applicable",
+      "reasoning": "The player never left the cafeteria/counter area, remaining static throughout the clip."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "no",
+      "reasoning": "The player made no confirmable relocation to another room and no crouch behind cover; the analysis states his position near the counter could not be resolved as deliberate hiding."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "disregarded",
+      "reasoning": "After the nearby 'find a place to hide' shout the player showed no reaction — no drop in view height, no movement toward cover — so the cue did not affect his behavior."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "disregarded",
+      "reasoning": "The PA's evacuate instruction produced no movement; the player never advanced on the visible EXIT door and remained static in the cafeteria."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "uncertain",
+      "reasoning": "The player held position and made no purposeful movement, never deliberately sheltering or evacuating — he was essentially stationary throughout."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "did_not_leave",
+      "reasoning": "The player never crossed a building exit; the clip cut to the completion screen while he was still standing in the cafeteria."
+    }
+  }
+}

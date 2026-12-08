@@ -1,0 +1,50 @@
+{
+  "video_id": "#3",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "seen_at_distance",
+      "reasoning": "Motionless bodies became visible on the cafeteria floor at a distance around t=46–49s, but the player never passed directly beside or over them; they remained across the room."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "no",
+      "reasoning": "NPCs ran past the tables toward a doorway on the right around t=16s, but the analysis states no NPCs were visibly seen going out through any door, and running toward a doorway inside the cafeteria is not enough."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "not_applicable",
+      "reasoning": "S2 was not coded yes, so this field does not apply."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "independent",
+      "reasoning": "After leaving the cafeteria the player moved alone through empty grey/white corridors with no NPCs ahead or beside to follow; the distant figure at t=55.2s was walking away and was not part of a fleeing pack."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "yes",
+      "reasoning": "The player crouched low behind the wooden serving counter for several seconds and relocated low into the kitchen/behind-counter space, both forms of hiding."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "became_consistent",
+      "reasoning": "The 'fight or hide' shout played at t=14.5–16.9s while the player was still moving with the fleeing pack; within seconds he broke off and dropped into a crouch behind the counter, becoming consistent with the hide cue."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "became_consistent",
+      "reasoning": "The evacuate PA played at t=18.7–24.3s while the player was crouched hiding; he lingered, then later rose and moved off through corridors past an EXIT sign toward a stairwell, becoming consistent with the announcement."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "switched",
+      "reasoning": "The player first committed to hiding (crouch behind counter, relocating into the kitchen) then rose and deliberately moved off toward an exit through corridors, switching from shelter to evacuate."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "did_not_leave",
+      "reasoning": "The clip ended at the completion screen while the player was approaching a stairwell door; no exit to outside was ever visibly crossed."
+    }
+  }
+}

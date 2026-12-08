@@ -1,0 +1,50 @@
+{
+  "video_id": "#21",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "seen_at_distance",
+      "reasoning": "Casualties appeared on the floor near tables and doorways from ~t=28.5s, but the player held position and never moved past or over them; they stayed visible only at a distance across the room."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "yes",
+      "reasoning": "Multiple NPCs ran out through both cafeteria doors after the gunshot, with the last visible figure exiting the far-right doorway at ~t=14.8s in the player's view."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "stayed",
+      "reasoning": "The player watched the crowd flee but never moved, remaining in the dining area through the entire clip until the completion screen."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "not_applicable",
+      "reasoning": "The player never left the cafeteria or kitchen, so there was no corridor route to follow."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "no",
+      "reasoning": "No crouch or drop in view height was observed, and the player never entered the kitchen, went behind the counter, or into any other room."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "disregarded",
+      "reasoning": "The nearby 'trying to find a place to hide' shout at t=12.2-13.9s produced no crouch or relocation; the player stayed put."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "disregarded",
+      "reasoning": "The PA 'find the nearest exit and evacuate' announcement at t=16.5-21.6s did not prompt any movement toward a door; the player remained stationary."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "uncertain",
+      "reasoning": "The player was essentially stationary the entire clip, neither deliberately evacuating nor sheltering, so no strategy can be determined."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "did_not_leave",
+      "reasoning": "The player never crossed any exit and remained inside the cafeteria until the trial-completion screen appeared."
+    }
+  }
+}

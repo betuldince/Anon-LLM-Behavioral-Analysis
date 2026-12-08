@@ -1,0 +1,50 @@
+{
+  "video_id": "#48",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "seen_at_distance",
+      "reasoning": "Two figures fell near the exit doorway at t=18-19s and a body remained visible near the EXIT, but the player stayed back and relocated into the kitchen rather than passing over them."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "yes",
+      "reasoning": "At t=7.8s a few NPCs drifted out through the doorway and from t=14-16.5s the fleeing pack clustered at and passed through the EXIT door in the player's view."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "stayed",
+      "reasoning": "The player moved toward the EXIT with the crowd but stopped short of the threshold and then retreated into the connected kitchen/serving area, never leaving the cafeteria space."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "not_applicable",
+      "reasoning": "The player never entered a corridor or left the cafeteria/kitchen; he moved into the kitchen instead."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "yes",
+      "reasoning": "The player relocated into the kitchen (a separate sheltered room) at ~t=24s and dropped into a sustained crouch behind the serving counter from t=33.8s to the end."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "became_consistent",
+      "reasoning": "The 'get out of the building' shout coincided with the player's first purposeful move at t=13.2s toward the EXIT with the pack, so the cue affected his movement even though he ultimately did not evacuate."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "became_consistent",
+      "reasoning": "When the shelter-in-place PA played at t=16.9s the player was still in the cafeteria near the exit, not sheltering; he then halted, moved into the kitchen, and crouched behind the counter, consistent with the announcement."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "switched",
+      "reasoning": "The player began a short-lived evacuate attempt toward the EXIT, then broke off, relocated to the kitchen and settled into a sustained crouched hiding position."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "did_not_leave",
+      "reasoning": "The player never crossed the building exit; he stopped short of the EXIT door and sheltered in the kitchen until the trial-complete screen appeared."
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "video_id": "#20",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "passed_close",
+      "reasoning": "The player moved directly among casualties near the room center (t=16-18s) and at t=35.8s passed low past/over a prone figure in a blue shirt amid bloodstains, so the route took him close to bodies."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "uncertain",
+      "reasoning": "NPCs are described as fleeing toward a doorway and running past the camera inside the cafeteria, but the analysis does not clearly confirm any NPC was in frame actually crossing out through the cafeteria door."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "not_applicable",
+      "reasoning": "S2 was not coded yes, so this field does not apply."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "independent",
+      "reasoning": "The corridor route was described as independent and largely solitary with no fleeing crowd beside or ahead; only a distant single figure (possibly the shooter) was visible far down the hall."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "no",
+      "reasoning": "The player never crouched behind cover; he moved at a low viewpoint through the open corridor with nothing nearby, and the corridor is not a sheltered room like a kitchen or classroom."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "disregarded",
+      "reasoning": "The nearby 'find a place to hide' shout played at t=12.4-13.6s, but the player never crouched or sought cover, instead moving with the fleeing pack, so the cue did not affect his behavior."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "became_consistent",
+      "reasoning": "The PA evacuate order played at t=17-19.4s while the player lingered in the cafeteria for another ~15 seconds before finally crossing to the corridor and out to the field, so his behavior became consistent only after a substantial delay."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "committed_evacuate",
+      "reasoning": "Across the clip the player consistently oriented toward an exit and ultimately left the building; he never deliberately concealed himself, so the strategy was evacuation throughout."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "alone",
+      "reasoning": "The analysis states no NPC or shooter was visible as he emerged onto the grassy field at t=54s, so he exited the building alone."
+    }
+  }
+}

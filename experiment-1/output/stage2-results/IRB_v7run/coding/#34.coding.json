@@ -1,0 +1,50 @@
+{
+  "video_id": "#34",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "passed_close",
+      "reasoning": "The player's route took him directly beside and low over a bloodstained casualty at t≈15-17s and again passing extremely close over a floor body at t≈21.8s, where the head and clothing fill the frame."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "yes",
+      "reasoning": "At t=16.8s the last two NPCs are clearly visible running out through the right-hand doorway under the green EXIT sign, and earlier NPCs passed out through that doorway at t=13.8-15.5s."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "left_after_them",
+      "reasoning": "The player held position in the emptied cafeteria at t=16.8-20s after the last NPCs had gone through the door, then crossed out into the corridor at ~21-22s with the room empty behind him."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "mixed",
+      "reasoning": "He followed the fleeing pack for the first several seconds inside the cafeteria toward the right-hand doorway, then found the corridors empty and took an independent route through the locker hallway to the exit alone."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "no",
+      "reasoning": "He dipped low over floor casualties twice but never sustained a hide behind cover, and passed through corridors without entering a concealed room; the analysis states evacuation was his strategy throughout."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "disregarded",
+      "reasoning": "The nearby woman's 'find a place to hide' shout at t=12-14.2s went unheeded — the player did not stop or crouch but kept advancing with the fleeing crowd toward the exit."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "became_consistent",
+      "reasoning": "The PA evacuate order played at t=17.6-22.1s while the player was still working his way out of the cafeteria, not yet in the corridor or at an exit; his subsequent movement out was consistent with the evacuate directive."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "committed_evacuate",
+      "reasoning": "The player moved toward exits throughout, never sustaining a hide despite brief low dips over casualties, and ultimately left the building through the EXIT double doors onto the grass."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "alone",
+      "reasoning": "From the corridor onward the halls were empty in both directions with no NPCs in view, and he crossed the EXIT double doors onto the grassy field alone at t=41.8s."
+    }
+  }
+}

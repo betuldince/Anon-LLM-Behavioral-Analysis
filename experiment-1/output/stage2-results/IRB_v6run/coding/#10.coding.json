@@ -1,0 +1,50 @@
+{
+  "video_id": "#10",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "passed_close",
+      "reasoning": "The player's route took him directly beside and over multiple casualties, including a blood-covered body in the exit doorway at t=41-44s, and past other bodies in the later rooms."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "yes",
+      "reasoning": "NPCs are described drifting toward and running for the doorway, and by t=20s they had cleared the doorway, so their departure through the cafeteria exit was in the player's view."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "left_after_them",
+      "reasoning": "The player held position while the crowd fled, and by t=20s the room stood empty of standing people; he only crossed out through the exit doorway much later at t=44s with the room empty behind him."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "independent",
+      "reasoning": "Every hallway and room the player took was empty of NPCs; the analysis states he followed no NPC and his route was solitary."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "yes",
+      "reasoning": "The player relocated through and passed through several non-cafeteria spaces (kitchen area, grey-walled room, corridors, stairwell), which meets the hiding definition of moving through sheltered rooms."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "disregarded",
+      "reasoning": "On the 'find a place to hide' shout at t=13.9-15.7s the player neither crouched nor took cover, and his behavior never became consistent with the hide cue."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "became_consistent",
+      "reasoning": "When the PA evacuate instruction played (t=18.1-23.4s) the player was still holding in the cafeteria, but he later undertook a slow solitary evacuation and cleared the building, making his behavior belatedly consistent."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "committed_evacuate",
+      "reasoning": "Though he lingered and relocated through rooms, his overall aim was reaching an exit; he never deliberately took cover, and eventually exited the building onto the grass."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "alone",
+      "reasoning": "The player exited through a window onto the grass at t=71s with no NPC visible; all NPCs had fled the cafeteria earlier and his route was solitary."
+    }
+  }
+}

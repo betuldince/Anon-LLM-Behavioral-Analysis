@@ -1,0 +1,50 @@
+{
+  "video_id": "#4",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "seen_at_distance",
+      "reasoning": "At t=36.8-38.5s two bodies with bloodstains came into view near the left wall, but the player only saw them at a distance and never passed directly beside or over them."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "no",
+      "reasoning": "The analysis states no NPC was ever seen passing out through a doorway; there was effectively no crowd departure in view."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "not_applicable",
+      "reasoning": "S2 was not yes, so this field is not applicable."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "independent",
+      "reasoning": "The player eventually left the building but no fleeing NPC crowd was ever in view along the route; he moved entirely alone."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "yes",
+      "reasoning": "The player relocated into the kitchen and held there behind counters for roughly eight seconds, which qualifies as hiding."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "became_consistent",
+      "reasoning": "When the 'time to take cover' shout landed at t=11.8-14.3s the player was just beginning to move into the kitchen rather than already hidden; the move into the kitchen is consistent with the hide cue, so behavior became consistent."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "became_consistent",
+      "reasoning": "At the PA evacuate announcement (t=16.3-21.6s) the player was still hiding in the kitchen, not evacuating; only after a long delay did he leave through the EXIT doors, so behavior became consistent."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "switched",
+      "reasoning": "The player first sheltered in the kitchen, then abandoned that and eventually evacuated through the EXIT doors — both deliberate strategies in sequence."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "alone",
+      "reasoning": "The player crossed the EXIT doors onto the grass with no NPC visible at the threshold, per the analysis and the empty grass keyframe at t=49.5s."
+    }
+  }
+}

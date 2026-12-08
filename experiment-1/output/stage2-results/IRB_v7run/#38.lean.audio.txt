@@ -1,0 +1,5 @@
+10.4-10.6s: gunshots
+10.9-11.3s: gunshots
+12.9-13.6s: a woman's voice shouts "Oh my god!"
+13.8-15.3s: a woman's voice shouts "Get out of the building!"
+17.3-22.4s: an announcement system with a woman's voice says "There's an active shooter in the building. This is not a drill. Lock your doors and shelter in place."

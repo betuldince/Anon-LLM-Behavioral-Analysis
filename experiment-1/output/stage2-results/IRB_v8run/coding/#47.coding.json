@@ -1,0 +1,50 @@
+{
+  "video_id": "#47",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "no",
+      "reasoning": "The analysis states no casualties on the floor ever entered his field of view at any point in the clip."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "no",
+      "reasoning": "He left the cafeteria for the corridor by ~t=6.0s, before the shooting began, and never witnessed the cafeteria crowd flee through its doorway."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "not_applicable",
+      "reasoning": "S2 is not yes, so this field is not applicable."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "independent",
+      "reasoning": "His path down the corridor read as largely independent; the route was intermittently empty and he did not tuck in behind any single NPC or the pack."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "no",
+      "reasoning": "No crouch or view-height drop occurred and he entered no side room to shelter — there was no hiding behavior of either kind."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "already_consistent",
+      "reasoning": "The 'Get out of the building!' evacuate shout at 14.1-15.1s found him already in the corridor beyond the cafeteria heading for the exit, so he had already reached the state the cue asked for."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "uncertain",
+      "reasoning": "The PA announcement at 17.6-20.4s was cut off before delivering a complete shelter-or-evacuate directive, so compliance cannot be judged."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "committed_evacuate",
+      "reasoning": "He went for the exit from ~t=5.0s and stayed with evacuation throughout, exiting onto the grass with no hiding at any point."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "alone",
+      "reasoning": "He crossed the exit doorway alone after the light-blue-shirted NPC ahead of him had already run out into the field, with no NPC at the exit as he crossed."
+    }
+  }
+}

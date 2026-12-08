@@ -1,0 +1,4 @@
+12.1-14.2s: gunshots
+14.5-16.9s: a woman's voice says, "Oh my god! Time to fight or hide!"
+18.7-24.3s: an automated system voice says, "There is an active shooter in the building. This is not a drill. Find the nearest exit and evacuate."
+30.5-74.1s: background crying

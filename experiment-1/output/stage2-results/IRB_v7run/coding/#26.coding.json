@@ -1,0 +1,50 @@
+{
+  "video_id": "#26",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "no",
+      "reasoning": "The analysis states no casualties on the floor ever entered the frame at any point in the cafeteria, corridor, or outside."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "yes",
+      "reasoning": "NPCs were visibly streaming out through the right-side EXIT-marked cafeteria door (red, orange, striped, white shirts) as the player ran toward it."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "left_with_them",
+      "reasoning": "The player crossed the cafeteria threshold under the EXIT sign while NPCs were still funneling out and a white-shirted straggler was still walking through the doorway ahead of him."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "followed",
+      "reasoning": "NPCs were ahead of the player through the exit and down the locker-lined corridor, and he took the same evacuation route out, though at a distance."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "no",
+      "reasoning": "The player never crouched or sheltered behind cover; his only pauses were standing still at door thresholds in the open, not concealment."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "disregarded",
+      "reasoning": "The nearby woman's 'find a place to hide' shout did not change his behavior — he kept running toward the exit without crouching or diverting."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "already_consistent",
+      "reasoning": "When the PA evacuate order played (t=17-22s), the player was already crossing out of the cafeteria into the corridor beyond, matching the evacuate directive."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "committed_evacuate",
+      "reasoning": "The player headed for the exits from onset and continuously moved through corridors and out the building, never sheltering."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "alone",
+      "reasoning": "The analysis states he left the building alone with no NPCs at the doorway when he crossed onto the grass."
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "video_id": "#9",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "passed_close",
+      "reasoning": "At t=11.2s a blue-shirted casualty lay motionless near a table in view at close range, with blood particles nearby, and the player then moved forward through the cafeteria past that area."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "yes",
+      "reasoning": "At t=12.8s NPCs were visibly exiting through a doorway on the right of the cafeteria while the player was moving forward."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "left_with_them",
+      "reasoning": "The player began crossing the cafeteria and into the corridor while NPCs were still present and some were exiting through the doorway (t=12.8s), so he left while NPCs were still visibly leaving."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "followed",
+      "reasoning": "After a brief empty stretch, the player fell in directly behind a tight pack of fleeing NPCs (t=17.8s) and followed them for essentially the entire corridor run out the EXIT."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "no",
+      "reasoning": "The player never crouched behind cover nor diverted into any room; he ran straight through the cafeteria and corridor to the exit, showing no hiding behavior."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "disregarded",
+      "reasoning": "The proximal 'find a place to hide' shout (t=12.8-14.7s) did not alter behavior — the player continued straight toward the exit without crouching or sheltering."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "already_consistent",
+      "reasoning": "When the PA evacuate announcement played (t=17.1-22.2s) the player was already in the corridor moving toward the exit, consistent with evacuation."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "committed_evacuate",
+      "reasoning": "The player moved toward and out the EXIT door onto the grass without ever sheltering, committing to evacuation throughout."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "with_npcs",
+      "reasoning": "The player crossed the EXIT threshold at ~t=25.2s directly behind a pack of fleeing NPCs and emerged onto the lawn still running behind two visible NPCs (t=26.5s)."
+    }
+  }
+}

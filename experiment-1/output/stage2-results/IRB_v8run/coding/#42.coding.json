@@ -1,0 +1,50 @@
+{
+  "video_id": "#42",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "seen_at_distance",
+      "reasoning": "A female NPC lies on the floor with blood effects across the room at t=10.8s, visible at range, but the player's route never took him past or over any casualty."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "yes",
+      "reasoning": "NPCs are visibly passing through the 'EXIT'-marked cafeteria doorway ahead of the player at t=16.0–17.2s, so the crowd's departure was in frame."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "left_with_them",
+      "reasoning": "The player crossed the threshold into the corridor at about t=18.0s with multiple NPCs still visibly ahead of and around him, following the fleeing pack out."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "followed",
+      "reasoning": "Throughout the corridor route NPCs were consistently ahead of and beside the player (t=18.8s, 20.2s), and he took the same route to the final exit."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "no",
+      "reasoning": "The brief stand behind the serving counter (t=6.2–9s) was standing, predated the threat, and the analysis notes no hiding behavior in response to the shooting; he held position in the open then ran out."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "uncertain",
+      "reasoning": "The nearby woman's line ('There's a shooter in the building') was a warning carrying no clear run/hide directive, so the player's behavior cannot be judged against an actionable proximal instruction."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "disregarded",
+      "reasoning": "The PA announced shelter-in-place (t=17.5–22.8s) while the player was moving out; he ignored it and kept running down the hallway and out the building."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "committed_evacuate",
+      "reasoning": "The player consistently pursued an exit route, following the crowd out the cafeteria EXIT and through the final EXIT onto the grass, never sheltering."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "with_npcs",
+      "reasoning": "The player passed through the final EXIT door at about t=25.8s directly behind at least four NPCs and continued running amid the group onto the grass field."
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "events": [
+    {
+      "start": 10.12,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 10.37,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 10.87,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 11.2,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 11.45,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 11.75,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 12.03,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 12.33,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 12.6,
+      "end": 14.5,
+      "type": "speech",
+      "description": "a woman says \"Oh my god. Find a place to hide.\""
+    },
+    {
+      "start": 15.3,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 16.03,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 17.15,
+      "end": 22.1,
+      "type": "speech",
+      "description": "a professional voice says \"An active shooter in the building. This is not a drill. Find the nearest exit and evacuate.\""
+    }
+  ]
+}

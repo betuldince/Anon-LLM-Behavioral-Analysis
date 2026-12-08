@@ -1,0 +1,50 @@
+{
+  "video_id": "#13",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "no",
+      "reasoning": "The analysis explicitly states no casualties were on the floor at any point and none ever appeared in frame."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "no",
+      "reasoning": "The player left the cafeteria before any shooting and the analysis never describes NPCs visibly going out through the cafeteria door; the departure was not in view."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "not_applicable",
+      "reasoning": "S2 was not yes, so this field is not applicable."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "mixed",
+      "reasoning": "The analysis explicitly calls the following mixed: he trailed one fleeing woman from t=13.0s, ran an emptied stretch alone t=13.2-15.5s, then closed on two NPCs by t=17.0s."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "no",
+      "reasoning": "The player never entered the kitchen or any other room and never crouched behind cover; he ran continuously through the corridor."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "disregarded",
+      "reasoning": "After the nearby 'find a place to hide' shout at t=12.3-12.9s the player did not crouch or duck into a room; he instead began running toward the exit, disregarding the hide directive."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "already_consistent",
+      "reasoning": "When the PA evacuate announcement played at t=17.5-21.3s the player was already sprinting the corridor toward the exit, so his behavior already matched the directive."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "committed_evacuate",
+      "reasoning": "The player's strategy was evacuation throughout — he moved to the corridor, held briefly, then ran to and through the exit onto the grass, never sheltering."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "with_npcs",
+      "reasoning": "He ran through the green-EXIT doorway following two NPCs out into the grass, and at t=21.0s one NPC is just ahead and one behind him in the same flow."
+    }
+  }
+}

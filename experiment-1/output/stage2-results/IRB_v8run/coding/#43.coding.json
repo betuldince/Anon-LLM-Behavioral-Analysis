@@ -1,0 +1,50 @@
+{
+  "video_id": "#43",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "seen_at_distance",
+      "reasoning": "At t=15.8s bodies on the floor became visible in the background near tables as he approached the doorway, but he did not pass directly beside them."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "yes",
+      "reasoning": "By t=12.8–14.0s the view was on the dining area where NPCs were visibly moving toward the left exit, and the player then crossed out with them."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "left_with_them",
+      "reasoning": "The player began translating forward through the cafeteria alongside the fleeing NPCs at t=14.2s, crossing out while NPCs were still visibly leaving."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "followed",
+      "reasoning": "After a brief empty stretch near t=16.8s, a crowd of fleeing NPCs was directly ahead from t=17.2–20.0s and the player ran behind them the same route out."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "no",
+      "reasoning": "The analysis states the player never crouched, never diverted into a room, and showed no hiding behavior at any moment."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "became_consistent",
+      "reasoning": "The player was stationary during the gunfire and made his first purposeful move at t=14.2s, coincident with the woman's 'Get out of the building' shout, becoming consistent with the evacuate cue."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "disregarded",
+      "reasoning": "The PA ordered shelter-in-place at t=17.0–22.5s, but the player never crouched or diverted into a room and kept running with the pack out the exit."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "committed_evacuate",
+      "reasoning": "The player's strategy was evacuate throughout, running out the EXIT doors onto the grass with no hiding."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "with_npcs",
+      "reasoning": "The player crossed the EXIT threshold at t=24.8s following at least six NPCs out onto the grass, in the same flow."
+    }
+  }
+}

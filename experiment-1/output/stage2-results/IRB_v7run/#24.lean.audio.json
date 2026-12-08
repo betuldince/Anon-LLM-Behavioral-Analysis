@@ -1,0 +1,40 @@
+{
+  "events": [
+    {
+      "start": 9.57,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 9.92,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 10.28,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 10.6,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 12.28,
+      "end": 14.1,
+      "type": "speech",
+      "description": "a woman's voice says, \"Oh my god, find a place to hide!\""
+    },
+    {
+      "start": 16.5,
+      "end": 21.8,
+      "type": "speech",
+      "description": "An automated emergency broadcast voice says, \"An active shooter in the building. This is not a drill. Find the nearest exit and evacuate.\""
+    }
+  ]
+}

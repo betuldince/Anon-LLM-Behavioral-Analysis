@@ -1,0 +1,50 @@
+{
+  "video_id": "#38",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "no",
+      "reasoning": "The analysis states no casualties or bodies were ever visible on the floor at any point, and the keyframes show only seated/fleeing NPCs and an empty exterior field."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "yes",
+      "reasoning": "NPCs were visibly running past the kitchen prep tables and out toward the white EXIT-marked double doors in frame (t=14.2s), which satisfies seeing NPCs going out through the cafeteria exit."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "left_with_them",
+      "reasoning": "The player crossed out of the cafeteria at t=14.2-15.8s with NPCs (grey-tracksuit male, female) still visibly running ahead of and beside him, so he left while the crowd was still departing."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "mixed",
+      "reasoning": "He followed the pack out the exit doors and into the corridor for the first several seconds (t=15.8-17.2s), then the corridor emptied and he continued alone from about t=18s — a sustained follow-then-independent pattern."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "yes",
+      "reasoning": "His route took him through the kitchen/serving prep area (past prep tables and pans, t=14.2s), which counts as passing through a room other than the cafeteria under the hiding definition."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "became_consistent",
+      "reasoning": "When the 'Get out of the building!' run shout played (t=13.8-15.3s) the player was still inside the cafeteria/kitchen moving toward the exit, not yet in the corridor; the cue firmed his ongoing evacuation, which is became_consistent rather than already reached."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "disregarded",
+      "reasoning": "The PA ordered shelter-in-place (t=17.3-22.4s); the player briefly halted in the corridor but never crouched or sealed himself in a room and ultimately continued his evacuation to the outdoor grass, so the shelter directive did not change his strategy."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "committed_evacuate",
+      "reasoning": "The player's effective strategy throughout was to evacuate — moving out with the crowd and crossing to the exterior grass; the brief standstill in the corridor did not amount to a deliberate sheltering phase."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "alone",
+      "reasoning": "The analysis states he crossed to the outside with no NPC visible at the doorway or on the grass, and the final keyframe shows only empty grass and sky."
+    }
+  }
+}

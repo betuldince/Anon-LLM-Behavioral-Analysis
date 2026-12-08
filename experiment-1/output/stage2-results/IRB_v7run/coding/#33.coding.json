@@ -1,0 +1,50 @@
+{
+  "video_id": "#33",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "passed_close",
+      "reasoning": "Just past the cafeteria doorway a casualty in a striped shirt lay prone with blood pooled, and the player's route passed directly beside a blue-pants body at the doorway (t~18-23s), essentially passing over it at close range."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "yes",
+      "reasoning": "NPCs were visibly running toward and out the white EXIT doors of the cafeteria, and the player fell in directly behind them as they went through (t=13.5-14.8s)."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "left_with_them",
+      "reasoning": "The player crossed the cafeteria threshold at ~t=17.2s with three or four NPCs still running ahead of him and visible, so NPCs were still leaving as he crossed."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "followed",
+      "reasoning": "NPCs ran ahead of the player down the corridor, and two NPCs remained ahead of him at a distance through roughly t=32s along the same route the pack took."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "yes",
+      "reasoning": "At t~18.8-19.8s the view dropped low and held behind a door frame for about a second — a brief crouch behind cover — plus he passed through the corridor, a sheltered space."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "disregarded",
+      "reasoning": "When the woman shouted the hide instruction, the player did not crouch or seek concealment; instead he broke into movement and followed the fleeing pack out the EXIT, so the hide cue did not shape his behavior."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "already_consistent",
+      "reasoning": "The PA evacuate order (t=16.5-22.0s) played while the player was already crossing into the corridor beyond the cafeteria, so his behavior already matched the evacuate directive."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "committed_evacuate",
+      "reasoning": "The player's dominant and sustained strategy was heading for the exit and out onto the grass; the brief ~1-second crouch behind a door frame was momentary and not a deliberate shelter."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "alone",
+      "reasoning": "The player finished the last corridor stretch and passed through the EXIT doors onto the grass with no NPCs in view at the exit (t=35.5-36.8s)."
+    }
+  }
+}

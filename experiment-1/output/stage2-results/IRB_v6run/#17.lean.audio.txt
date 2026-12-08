@@ -1,0 +1,6 @@
+10.2-10.3s: gunshot
+10.7-10.8s: gunshot
+11.2-11.4s: gunshot
+12.8-14.3s: A woman screams "Oh my god, find a place to hide."
+14.5-16.5s: multiple gunshots
+17.2-22.2s: An emergency message plays, saying "There is an active shooter in the building. This is not a drill. Find the nearest exit and evacuate."

@@ -1,0 +1,50 @@
+{
+  "video_id": "#14",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "passed_close",
+      "reasoning": "At t=29.0-29.2s a casualty and bloodstain came into view close on the left, and the player passed directly beside two bodies as he moved toward the exit."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "no",
+      "reasoning": "The player turned away from the dining area and tucked behind the serving counter; no NPCs were seen going out through the cafeteria doorway."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "not_applicable",
+      "reasoning": "S2 was not yes, so this field does not apply."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "independent",
+      "reasoning": "No NPC was in view along the player's route out; he took an independent path past two floor casualties and exited alone."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "yes",
+      "reasoning": "The player moved into the corner behind/beside the serving counter — cover in a connected kitchen space — and held there roughly twelve seconds."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "became_consistent",
+      "reasoning": "When the 'find a place to hide' shout played the player was still holding position; within about two seconds he broke off to cover behind the counter, so the cue moved him toward hiding."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "became_consistent",
+      "reasoning": "The evacuate PA played while he sheltered behind the counter; he lingered several seconds then resumed movement and evacuated out the EXIT doors, becoming consistent after a delay."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "switched",
+      "reasoning": "He first deliberately sheltered behind the serving counter for ~12 seconds, then committed to evacuating out the double EXIT doors onto the grass."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "alone",
+      "reasoning": "He crossed the exit threshold onto the grassy field with no NPC visible at the doorway or beyond it."
+    }
+  }
+}

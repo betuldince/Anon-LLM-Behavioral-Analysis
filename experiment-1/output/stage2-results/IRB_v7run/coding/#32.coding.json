@@ -1,0 +1,50 @@
+{
+  "video_id": "#32",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "seen_at_distance",
+      "reasoning": "Casualties came into view for the first time around t=38.5–40.0s as several bodies lying at a distance, seen through gaps between furniture, and the player never passed directly beside or over them."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "no",
+      "reasoning": "NPCs were only seen walking through a corridor outside via a side window; none were ever visibly going out through the cafeteria's own doorway."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "not_applicable",
+      "reasoning": "S2 was not yes, so this field does not apply."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "independent",
+      "reasoning": "After moving into the kitchen and corridors the player was alone; no NPCs were in view along his route, which was empty throughout."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "yes",
+      "reasoning": "He relocated into the kitchen and repeatedly crouched behind cover (t=18.8s, t=32.8s, t=38.5s) in connected sheltered spaces."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "already_consistent",
+      "reasoning": "The nearby 'find a place to hide' shout at t=12.3–13.6s came when he was already inside the kitchen, a concealed space."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "became_consistent",
+      "reasoning": "The PA evacuate order played while he was crouched and hiding; his behavior only became consistent later, after a long meandering interval, reaching and crossing the exit at t=53.0s."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "switched",
+      "reasoning": "He first hid (kitchen and repeated crouching behind cover) then evacuated through the exit doors onto the grass — a hide-then-evacuate switch."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "alone",
+      "reasoning": "He crossed the EXIT doors at t=53.0s with no NPC anywhere in frame, emerging onto the grass alone."
+    }
+  }
+}

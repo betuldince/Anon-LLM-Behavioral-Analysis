@@ -1,0 +1,46 @@
+{
+  "events": [
+    {
+      "start": 10.93,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 11.2,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 12.35,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 13.01,
+      "end": 13.84,
+      "type": "speech",
+      "description": "A woman screams \"Oh my god!\""
+    },
+    {
+      "start": 14.12,
+      "end": 15.06,
+      "type": "speech",
+      "description": "A woman yells \"Get out of the building!\""
+    },
+    {
+      "start": 15.65,
+      "end": 15.82,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 17.58,
+      "end": 20.35,
+      "type": "speech",
+      "description": "A woman says \"There's an active shooter in the building. This is not a\""
+    }
+  ]
+}

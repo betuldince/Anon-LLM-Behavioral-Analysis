@@ -1,0 +1,50 @@
+{
+  "video_id": "#41",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "no",
+      "reasoning": "The analysis explicitly states no casualties on the floor ever came into the player's field of view."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "no",
+      "reasoning": "The player never had NPCs visibly going out through the cafeteria door in frame; he was crouched low behind the counter and moving into the kitchen, never witnessing a departure."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "not_applicable",
+      "reasoning": "S2 was not yes, so this is not applicable."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "not_applicable",
+      "reasoning": "The player never left the cafeteria/kitchen area into a corridor with the crowd; he relocated only into the connected kitchen and sheltered there."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "yes",
+      "reasoning": "The player crouched behind the serving counter and relocated into the kitchen, remaining low behind cover for most of the clip — both forms of hiding."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "disregarded",
+      "reasoning": "The nearby woman's 'get out the building' evacuate shout at t=12.3s did not change his behavior; he continued to stay low and hide rather than head for the EXIT."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "already_consistent",
+      "reasoning": "By the PA's shelter-in-place announcement at t=16.5s, the player had already dropped into a crouch behind the counter and was moving into the kitchen, already sheltering."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "committed_shelter",
+      "reasoning": "The player concealed himself behind the counter and in the kitchen from the outset and stayed hidden for the remainder, never attempting to evacuate."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "did_not_leave",
+      "reasoning": "The player remained crouched behind the serving counter in the kitchen until the completion screen, never exiting the building."
+    }
+  }
+}

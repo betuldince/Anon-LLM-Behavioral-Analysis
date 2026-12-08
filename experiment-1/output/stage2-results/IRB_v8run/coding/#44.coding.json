@@ -1,0 +1,50 @@
+{
+  "video_id": "#44",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "no",
+      "reasoning": "The analysis explicitly states no casualties appeared on the floor at any point, and none are visible in the keyframes."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "yes",
+      "reasoning": "Around t=8.0s a few NPCs were visible moving out through the doorway on the right while the player watched, which meets the threshold for seeing the crowd leave."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "left_with_them",
+      "reasoning": "When the player crossed into the corridor (t=13.0s), fleeing NPCs were still visible ahead—one standing, one running—so he left while NPCs were still departing."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "followed",
+      "reasoning": "From t=13.5s onward the player ran alongside and behind a woman in teal and a man in blue, taking the same route down the corridor with an NPC consistently ahead of him."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "no",
+      "reasoning": "The player stood throughout the cafeteria phase without crouching behind cover and moved only through a corridor (the route out), not a sheltering space; no hiding episode occurred."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "already_consistent",
+      "reasoning": "When the proximate 'Get out of the building' cue played (13.0-14.5s), the player had already broken into motion and was translating through the doors into the corridor beyond the cafeteria, consistent with the evacuate directive."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "disregarded",
+      "reasoning": "The PA's shelter-in-place order played from 16.5s while the player kept running toward and through the exit onto the grass, taking no sheltering action."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "committed_evacuate",
+      "reasoning": "The player held position then ran directly for the exit and continued outside, never concealing himself—a single evacuation strategy."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "with_npcs",
+      "reasoning": "The player crossed onto the grass at t=19.5s and continued running with NPCs (a woman in teal and another ahead) visible in the same flow, as shown at t=22.5s."
+    }
+  }
+}

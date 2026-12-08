@@ -1,0 +1,50 @@
+{
+  "video_id": "#17",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "no",
+      "reasoning": "The analysis explicitly states no casualty was ever visible on the floor along the route, in the cafeteria or corridors."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "no",
+      "reasoning": "NPCs were only seen drifting toward the doorway; the player never had NPCs visibly going out through the cafeteria door in frame before breaking for the exit."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "not_applicable",
+      "reasoning": "S2 was not coded yes, so this field does not apply."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "followed",
+      "reasoning": "From t=15.2s onward the player ran close behind a group of fleeing NPCs down the glass hallway and red-locker corridor, taking the same route out the entire way."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "no",
+      "reasoning": "The player never crouched behind cover and never passed through a sheltered room like a kitchen or classroom; the viewpoint stayed at table height and moved straight down corridors."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "disregarded",
+      "reasoning": "The nearby 'find a place to hide' shout played, but the player did not crouch or seek cover, instead breaking straight for the exit."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "already_consistent",
+      "reasoning": "When the PA evacuate order played at t=17.2s the player was already well into the corridor heading for the exit."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "committed_evacuate",
+      "reasoning": "The player pursued an exit from the outset and stayed with it, never sheltering, exiting onto the grass field."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "with_npcs",
+      "reasoning": "The player crossed the exit threshold following the pack, with several NPCs visible in and just beyond the doorway as they went outside together."
+    }
+  }
+}

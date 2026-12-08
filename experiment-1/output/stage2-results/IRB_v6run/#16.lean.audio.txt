@@ -1,0 +1,9 @@
+9.5s: gunshot
+10.3s: gunshot
+11.2s: gunshot
+12s: gunshot
+12.3-14s: A woman screams "Oh my god! Finally, we survived."
+13.5s: gunshot
+14.5s: gunshot
+16.5-22s: An automated voice says "There's an active shooter in the building. This is not a drill. Find the nearest exit and evacuate."
+25-36s: sobbing

@@ -1,0 +1,50 @@
+{
+  "video_id": "#49",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "seen_at_distance",
+      "reasoning": "Casualties and bloodstains were visible—one body appeared as he moved forward and multiple prone bodies were seen across the room under tables (t=50.2s)—but the analysis states he passed no casualty directly; bodies remained at a distance."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "yes",
+      "reasoning": "As early as t=7.8s NPCs were already moving toward and through the main exit door, giving the player the crowd's departure in view before any gunfire."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "stayed",
+      "reasoning": "He saw the crowd leave but did not follow; he crouched behind a table and remained in the cafeteria for the rest of the clip."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "not_applicable",
+      "reasoning": "The player never left the cafeteria, never entered a corridor, kitchen, or any other room."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "yes",
+      "reasoning": "He dropped low behind a table/bench at t=13.8s and held a crouched position behind cover for essentially the entire remainder of the clip."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "disregarded",
+      "reasoning": "The woman's 'Get out of the building!' was an evacuate directive; he made a brief forward move but then went to ground and sheltered instead of leaving, so the evacuate cue did not shape his final behavior."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "already_consistent",
+      "reasoning": "The PA shelter-in-place announcement (t=16.5-21.6s) came a couple of seconds after he had already dropped into a crouch behind a table, so he was already in the concealed/sheltering state it asked for."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "committed_shelter",
+      "reasoning": "After a brief forward step he concealed himself behind a table and sustained that hiding posture to the end—one deliberate strategy: shelter."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "did_not_leave",
+      "reasoning": "The player never reached or crossed a building exit; he remained crouched in the cafeteria until the trial completion screen appeared."
+    }
+  }
+}

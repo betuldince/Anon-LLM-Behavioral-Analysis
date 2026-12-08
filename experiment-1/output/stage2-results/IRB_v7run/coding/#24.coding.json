@@ -1,0 +1,50 @@
+{
+  "video_id": "#24",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "seen_at_distance",
+      "reasoning": "A casualty in red clothing lay down the hallway to the right at t=17.0s, seen at a distance and not passed directly beside."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "yes",
+      "reasoning": "NPCs streamed toward the EXIT double doors and a woman in blue ran through the doorway at t=14.5s, clearly leaving through the cafeteria door in view."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "left_with_them",
+      "reasoning": "The player moved forward with the pack as NPCs visibly passed ahead through the doors and crossed the threshold around t=16.8s while the crowd was still leaving."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "mixed",
+      "reasoning": "He followed the NPC pack out and along the corridor, then broke off into a solitary pause near the restrooms for several seconds (t=22.8–30.2s), then resumed following NPCs to the exit."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "no",
+      "reasoning": "His restroom-area pause was standing and looking around against a pillar; he never crouched behind cover nor entered a sheltered room, so no hiding occurred."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "disregarded",
+      "reasoning": "The nearby woman shouted 'find a place to hide' at t=12.3–14.1s, but the player did not crouch or seek cover; instead he moved out with the fleeing crowd, disregarding the hide directive."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "already_consistent",
+      "reasoning": "The PA evacuate announcement (t=16.5–21.8s) began while the player was already in the corridor heading outward, so he was already complying."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "committed_evacuate",
+      "reasoning": "His strategy was evacuation throughout — he moved out with the crowd and continued to the exit and outside, with no hiding behavior."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "with_npcs",
+      "reasoning": "He crossed the exit doors right behind a dark-clothed figure who ran out ahead, and two figures are visible running just ahead across the grass at t=44.5–45.5s, a crowd-consistent exit through the same door."
+    }
+  }
+}

@@ -1,0 +1,8 @@
+9.6s: gunshot
+9.9s: gunshot
+10.2s: gunshot
+10.7s: gunshot
+11.2s: gunshot
+12.0s: gunshot
+12.2-14.2s: a woman's voice says, "Oh my god, find a place to hide!"
+16.5-21.5s: an automated announcement says, "There is an active shooter in the building. This is not a drill. Find the nearest exit and evacuate."

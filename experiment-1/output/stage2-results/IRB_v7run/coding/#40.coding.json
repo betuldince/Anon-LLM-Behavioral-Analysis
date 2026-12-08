@@ -1,0 +1,50 @@
+{
+  "video_id": "#40",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "seen_at_distance",
+      "reasoning": "Casualties became visible on the floor at a distance in the corridor (t=22.8s, 24.0s), but the player kept them well ahead and never passed directly beside or over a body."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "no",
+      "reasoning": "The player left the cafeteria before any shooting began and never had NPCs going out through the cafeteria doorway in view."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "not_applicable",
+      "reasoning": "S2 was not yes, so this is not applicable."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "mixed",
+      "reasoning": "The player moved independently through the stairwell alone, then fell in behind a small group of NPCs down the final locker-lined corridor and out the exit doors."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "yes",
+      "reasoning": "The player relocated through a stairwell (a sheltered space other than the cafeteria) and briefly held position at a stairwell door for about two seconds, both of which count as hiding."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "already_consistent",
+      "reasoning": "When the nearby 'Get out of the building' shout played (t=13.5-14.5s), the player had already left the cafeteria and was in the corridor/stairwell, already acting on the evacuate directive."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "disregarded",
+      "reasoning": "The PA announced 'shelter in place' at t=17.2-22.2s, but the player did not shelter, pressing on down the stairwell and out to evacuate after only an ambiguous brief pause."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "committed_evacuate",
+      "reasoning": "The player moved toward and out the exit throughout, ending on the grass outside; the brief stairwell pause was incidental rather than a deliberate shelter."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "with_npcs",
+      "reasoning": "Two NPCs passed through the green-marked EXIT doors just ahead of the player (t=29.8s), and the player crossed the threshold within a couple seconds, leaving in the same flow."
+    }
+  }
+}

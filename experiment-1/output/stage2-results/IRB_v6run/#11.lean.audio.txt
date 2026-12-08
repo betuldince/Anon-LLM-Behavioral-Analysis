@@ -1,0 +1,6 @@
+10.0s: gunshot
+10.9s: gunshot
+11.5s: gunshot
+12.4-14.5s: A woman says, "Oh my god, find a place to hide!"
+16.9-22.0s: An automated alarm message says, "Active shooter in the building. This is not a drill. Find the nearest exit and evacuate."
+30.9-72.7s: crying

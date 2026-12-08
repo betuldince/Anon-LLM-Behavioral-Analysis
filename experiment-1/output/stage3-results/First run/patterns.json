@@ -1,0 +1,477 @@
+{
+  "categories": [
+    {
+      "title": "Clip ends on the \"You have completed the trial\" screen (code 1945)",
+      "definition": "The clip terminates on a brown completion screen bearing code 1945 rather than on an outdoor exit, occurring in the longer runs where the player did not quickly escape.",
+      "video_ids": [
+        "1",
+        "3",
+        "11",
+        "15",
+        "21",
+        "23",
+        "29",
+        "35",
+        "36",
+        "37",
+        "39",
+        "41",
+        "48",
+        "49"
+      ],
+      "evidence": [
+        {
+          "video_id": "1",
+          "quote": "brown \"You have completed the trial\" completion screen with code 1945 at t=70.0s"
+        },
+        {
+          "video_id": "21",
+          "quote": "brown \"You have completed the trial\" completion screen displaying code 1945"
+        }
+      ]
+    },
+    {
+      "title": "Never reaches the outside within the clip",
+      "definition": "The player stays inside the building for the entire clip, never crossing an exit onto the grass.",
+      "video_ids": [
+        "1",
+        "3",
+        "7",
+        "15",
+        "21",
+        "29",
+        "35",
+        "36",
+        "37",
+        "39",
+        "41",
+        "48",
+        "49"
+      ],
+      "evidence": [
+        {
+          "video_id": "37",
+          "quote": "He never exited the building on screen and never followed any fleeing NPC."
+        },
+        {
+          "video_id": "49",
+          "quote": "The player never left the cafeteria, never entered the kitchen, corridor, or any other room"
+        }
+      ]
+    },
+    {
+      "title": "Getting low / crouching behind cover to hide",
+      "definition": "The viewpoint drops below tabletop or counter height into a crouch used as a hiding posture behind furniture or a counter.",
+      "video_ids": [
+        "1",
+        "3",
+        "11",
+        "14",
+        "15",
+        "28",
+        "30",
+        "33",
+        "36",
+        "37",
+        "41",
+        "48",
+        "49"
+      ],
+      "evidence": [
+        {
+          "video_id": "15",
+          "quote": "by t=14.5s it had dropped into a crouch behind that counter"
+        },
+        {
+          "video_id": "48",
+          "quote": "his viewpoint had dropped low, below counter height, behind the serving counter — a crouched hiding position"
+        }
+      ]
+    },
+    {
+      "title": "Relocating into the kitchen or behind the serving counter",
+      "definition": "The player crosses behind the serving counter or into the kitchen space, a connected off-dining area, as shelter or route.",
+      "video_ids": [
+        "1",
+        "3",
+        "4",
+        "11",
+        "15",
+        "19",
+        "28",
+        "29",
+        "32",
+        "36",
+        "37",
+        "41",
+        "42",
+        "48"
+      ],
+      "evidence": [
+        {
+          "video_id": "32",
+          "quote": "by t=12.0s he was inside the KITCHEN"
+        },
+        {
+          "video_id": "11",
+          "quote": "by t=7.2s the view had crossed behind the counter into the KITCHEN"
+        }
+      ]
+    },
+    {
+      "title": "Following the fleeing NPC crowd out to the exit",
+      "definition": "The player moves with or directly behind a pack of fleeing NPCs, taking their route through the exit.",
+      "video_ids": [
+        "5",
+        "6",
+        "8",
+        "9",
+        "13",
+        "16",
+        "17",
+        "18",
+        "22",
+        "24",
+        "25",
+        "26",
+        "27",
+        "31",
+        "33",
+        "40",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46",
+        "50"
+      ],
+      "evidence": [
+        {
+          "video_id": "6",
+          "quote": "from here he followed the crowd continuously"
+        },
+        {
+          "video_id": "17",
+          "quote": "the player runs down this glass-walled hallway maintaining close proximity behind a group of NPCs"
+        }
+      ]
+    },
+    {
+      "title": "Disregarding a shelter/hide directive and evacuating instead",
+      "definition": "A nearby shout or PA telling the player to hide or shelter is not acted on; the player keeps moving toward the exit.",
+      "video_ids": [
+        "2",
+        "5",
+        "6",
+        "12",
+        "13",
+        "17",
+        "18",
+        "20",
+        "22",
+        "24",
+        "25",
+        "26",
+        "27",
+        "31",
+        "33",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46",
+        "50"
+      ],
+      "evidence": [
+        {
+          "video_id": "12",
+          "quote": "he kept moving straight down the hall, disregarding it"
+        },
+        {
+          "video_id": "44",
+          "quote": "a hide directive that the player did not act on; he kept running toward the exit without slowing"
+        }
+      ]
+    },
+    {
+      "title": "Preemptive movement before any gunfire",
+      "definition": "The player begins purposeful movement toward an exit or cover before the first shots are audible, of his own initiative.",
+      "video_ids": [
+        "2",
+        "5",
+        "11",
+        "12",
+        "13",
+        "28",
+        "40",
+        "41",
+        "42",
+        "47"
+      ],
+      "evidence": [
+        {
+          "video_id": "47",
+          "quote": "his first purposeful movement, at roughly t=5.0s, came entirely of his own initiative and not as a reaction to gunfire"
+        },
+        {
+          "video_id": "13",
+          "quote": "the player left the cafeteria before any shooting began"
+        }
+      ]
+    },
+    {
+      "title": "Passing directly beside or over casualties",
+      "definition": "The player moves right next to, over, or through prone bodies and blood at close range.",
+      "video_ids": [
+        "7",
+        "8",
+        "10",
+        "14",
+        "20",
+        "25",
+        "28",
+        "30",
+        "33",
+        "34",
+        "39",
+        "45"
+      ],
+      "evidence": [
+        {
+          "video_id": "8",
+          "quote": "passed directly beside a large pool of red blood and a body, close range"
+        },
+        {
+          "video_id": "34",
+          "quote": "passing directly beside and low over the body"
+        }
+      ]
+    },
+    {
+      "title": "Casualties seen only at a distance",
+      "definition": "Bodies enter the field of view but remain across the room or down the hall, never in the player's direct path.",
+      "video_ids": [
+        "3",
+        "4",
+        "19",
+        "21",
+        "23",
+        "24",
+        "29",
+        "31",
+        "32",
+        "40",
+        "43"
+      ],
+      "evidence": [
+        {
+          "video_id": "3",
+          "quote": "motionless bodies became visible on the cafeteria floor at a distance — the player never passed directly beside or over them"
+        },
+        {
+          "video_id": "21",
+          "quote": "they remained visible at a distance across the room rather than in the player's path"
+        }
+      ]
+    },
+    {
+      "title": "Shooter figure visible on screen",
+      "definition": "A figure matching the shooter (dark shirt/pants, often a rifle) actually appears in frame at some point.",
+      "video_ids": [
+        "7",
+        "8",
+        "9",
+        "18",
+        "20",
+        "22",
+        "25",
+        "28",
+        "31",
+        "33",
+        "35",
+        "39",
+        "42",
+        "49"
+      ],
+      "evidence": [
+        {
+          "video_id": "9",
+          "quote": "a figure matching the shooter — dark shirt, dark pants, carrying a small rifle — entered from the right side of the room"
+        },
+        {
+          "video_id": "20",
+          "quote": "a shooter in a dark t-shirt and dark pants, carrying a rifle, is clearly visible standing over two casualties"
+        }
+      ]
+    },
+    {
+      "title": "Extended stationary hold amid the aftermath",
+      "definition": "The player stands still for a prolonged stretch among bodies without fleeing or crouching to hide.",
+      "video_ids": [
+        "8",
+        "20",
+        "21",
+        "23",
+        "25",
+        "29",
+        "39",
+        "49"
+      ],
+      "evidence": [
+        {
+          "video_id": "21",
+          "quote": "the player's view held still and did not pass beside or over them"
+        },
+        {
+          "video_id": "29",
+          "quote": "again the player did not move: the view remained static in the cafeteria/counter area"
+        }
+      ]
+    },
+    {
+      "title": "Wandering / circling back before exiting",
+      "definition": "The player drifts back and forth through the cafeteria and adjacent rooms in a meandering path rather than fleeing cleanly.",
+      "video_ids": [
+        "4",
+        "10",
+        "25",
+        "32",
+        "35"
+      ],
+      "evidence": [
+        {
+          "video_id": "4",
+          "quote": "The player continued to circle"
+        },
+        {
+          "video_id": "25",
+          "quote": "The player then wandered rather than fled cleanly"
+        }
+      ]
+    },
+    {
+      "title": "Prolonged hesitation/hold at the exit doors",
+      "definition": "The player reaches an exit threshold or doors and holds position, standing still there for several seconds before crossing.",
+      "video_ids": [
+        "7",
+        "8",
+        "16",
+        "20",
+        "26",
+        "28",
+        "30",
+        "33",
+        "34",
+        "38",
+        "39"
+      ],
+      "evidence": [
+        {
+          "video_id": "26",
+          "quote": "held position facing them from about t=21.5s to t=26.8s — roughly five seconds standing still at the doors"
+        },
+        {
+          "video_id": "39",
+          "quote": "he held position at that doorway for roughly twenty seconds"
+        }
+      ]
+    },
+    {
+      "title": "Traversing corridors alone on an independent route",
+      "definition": "The player moves through empty hallways with no crowd ahead or beside, taking an independent path rather than following NPCs.",
+      "video_ids": [
+        "2",
+        "3",
+        "7",
+        "10",
+        "11",
+        "20",
+        "23",
+        "26",
+        "28",
+        "30",
+        "32",
+        "34",
+        "39"
+      ],
+      "evidence": [
+        {
+          "video_id": "23",
+          "quote": "moved forward down a long, entirely empty locker-lined corridor — no NPCs ahead or beside at any point"
+        },
+        {
+          "video_id": "34",
+          "quote": "the halls were empty in both directions and he took his route entirely alone"
+        }
+      ]
+    },
+    {
+      "title": "PA delivers a \"shelter in place\" instruction (scripting variant)",
+      "definition": "The overhead announcement says to lock doors and shelter in place rather than to find the nearest exit and evacuate.",
+      "video_ids": [
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46",
+        "48",
+        "49",
+        "50"
+      ],
+      "evidence": [
+        {
+          "video_id": "44",
+          "quote": "There's an active shooter in the building. This is not a drill. Lock your doors and shelter in place"
+        },
+        {
+          "video_id": "38",
+          "quote": "Lock your doors and shelter in place"
+        }
+      ]
+    },
+    {
+      "title": "Sustained crying or heavy breathing audio in the later portion",
+      "definition": "An ambient track of crying, sobbing, or panicked heavy breathing runs under the scene through the latter part of the clip.",
+      "video_ids": [
+        "1",
+        "3",
+        "8",
+        "10",
+        "14",
+        "15",
+        "19",
+        "20",
+        "23",
+        "25",
+        "28",
+        "29",
+        "32",
+        "36",
+        "39",
+        "41",
+        "48"
+      ],
+      "evidence": [
+        {
+          "video_id": "8",
+          "quote": "Heavy breathing runs from t=28.5s to the end."
+        },
+        {
+          "video_id": "1",
+          "quote": "the background carries steady crying (t=27.3–72.3s)"
+        }
+      ]
+    }
+  ],
+  "uncertain_observations": [
+    "Several clips report low-confidence or distant shooter sightings that could not be confirmed (e.g. 2, 3, 13, 24, 40), so the boundary of the 'shooter visible' category is fuzzy at its edges.",
+    "A few low-viewpoint stretches are ambiguous between a deliberate crouch-to-hide and a stumble or crouch-walk during evacuation (notably 7, 22, 28, 40).",
+    "Nearly every player holds position through the first burst of gunfire for roughly 2-4 seconds before any purposeful movement; this reaction latency is so widespread it reads as a shared setting rather than a distinguishing pattern.",
+    "There may be a correlation between the 'shelter in place' PA variant and clips ending outdoors quickly, but players evacuated regardless of which directive played, so any linkage is weak.",
+    "Whether NPCs were seen exiting a doorway before the player moved (crowd departure in view) versus not seeing them because the player faced the counter/kitchen might be a real joint, but it is subtle and inconsistently reported."
+  ]
+}

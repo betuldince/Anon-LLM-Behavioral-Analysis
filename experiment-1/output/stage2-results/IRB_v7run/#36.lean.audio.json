@@ -1,0 +1,82 @@
+{
+  "events": [
+    {
+      "start": 9.88,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 10.87,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 11.23,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 12.01,
+      "end": 12.35,
+      "type": "speech",
+      "description": "A woman's voice shouts, \"Oh my god!\""
+    },
+    {
+      "start": 12.44,
+      "end": 13.91,
+      "type": "speech",
+      "description": "A woman's voice shouts, \"Sign of the past, find!\""
+    },
+    {
+      "start": 16.59,
+      "end": 22.0,
+      "type": "speech",
+      "description": "A computer-generated voice says, \"There is an active shooter in the building. This is not a drill. Find the nearest exit and evacuate.\""
+    },
+    {
+      "start": 28.25,
+      "end": 30.58,
+      "type": "sound",
+      "description": "heavy breathing"
+    },
+    {
+      "start": 34.61,
+      "end": 37.19,
+      "type": "sound",
+      "description": "heavy breathing"
+    },
+    {
+      "start": 41.56,
+      "end": 44.02,
+      "type": "sound",
+      "description": "heavy breathing"
+    },
+    {
+      "start": 48.56,
+      "end": 50.8,
+      "type": "sound",
+      "description": "heavy breathing"
+    },
+    {
+      "start": 55.45,
+      "end": 57.77,
+      "type": "sound",
+      "description": "heavy breathing"
+    },
+    {
+      "start": 62.15,
+      "end": 64.6,
+      "type": "sound",
+      "description": "heavy breathing"
+    },
+    {
+      "start": 69.45,
+      "end": 71.39,
+      "type": "sound",
+      "description": "heavy breathing"
+    }
+  ]
+}

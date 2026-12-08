@@ -1,0 +1,46 @@
+{
+  "events": [
+    {
+      "start": 10.5,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 11.23,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 11.75,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 12.06,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 12.35,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 13.04,
+      "end": 15.69,
+      "type": "speech",
+      "description": "a woman says \"Oh my god, try to find the fire!\""
+    },
+    {
+      "start": 17.65,
+      "end": 22.28,
+      "type": "speech",
+      "description": "a female PA announcer says \"An active shooter in the building. This is not a drill. Find the nearest exit and evacuate.\""
+    }
+  ]
+}

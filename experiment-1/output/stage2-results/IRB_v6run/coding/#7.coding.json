@@ -1,0 +1,50 @@
+{
+  "video_id": "#7",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "passed_close",
+      "reasoning": "The analysis states the player passed directly beside a body on the floor near the benches at t=17.0s and close beside another motionless NPC with blood at t=27.0s, so casualties were encountered at close range."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "yes",
+      "reasoning": "Around t=7.0s a few NPCs are seen exiting through a doorway on the right side of the cafeteria while in the player's view, satisfying the criterion of NPCs visibly going out through the door."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "left_after_them",
+      "reasoning": "The player held position through the departure and gunfire, remaining in the cafeteria roughly twenty seconds while the room emptied, then crossed the EXIT doors at t=30.0s with no NPCs at the doorway — the room empty behind him."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "independent",
+      "reasoning": "After leaving, the hallway ran empty ahead and beside the player for most of its length, with only distant figures far down the hall, so he took an independent route with no NPC to follow."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "no",
+      "reasoning": "The player never relocated into a sheltered room (kitchen, stairwell, classroom) and only possibly briefly dropped low at t=32.8–33.8s, which the analysis calls ambiguous; overall it concludes there was no sustained hiding."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "disregarded",
+      "reasoning": "When the nearby 'find a place to hide' shout played at t=13.0–14.5s, the player did not crouch or relocate, remaining standing in the dining room — the cue did not affect his behavior."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "became_consistent",
+      "reasoning": "During the evacuate PA at t=17.5–22.5s the player was still holding position deep in the cafeteria, not evacuating; he only belatedly moved to the EXIT doors at t=30.0s, so the announcement eventually shaped his strategy."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "committed_evacuate",
+      "reasoning": "The player's sole deliberate strategy was a slow, independent evacuation to the EXIT doors and out through the corridor; he never took cover or sheltered."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "alone",
+      "reasoning": "As the player reached and crossed the final EXIT into the exterior grass area, no NPCs were visible at the doorway — the last frame shows only the empty outdoor scene, so he left alone."
+    }
+  }
+}

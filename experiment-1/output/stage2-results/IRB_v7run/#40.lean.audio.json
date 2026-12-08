@@ -1,0 +1,46 @@
+{
+  "events": [
+    {
+      "start": 10.22,
+      "end": 10.5,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 10.75,
+      "end": 11.2,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 11.5,
+      "end": 11.8,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 12.3,
+      "end": 12.9,
+      "type": "speech",
+      "description": "A woman's voice says, \"Oh my god.\""
+    },
+    {
+      "start": 13.5,
+      "end": 14.5,
+      "type": "speech",
+      "description": "A person shouts, \"Get out of the building.\""
+    },
+    {
+      "start": 14.8,
+      "end": 16.5,
+      "type": "sound",
+      "description": "gunshots"
+    },
+    {
+      "start": 17.2,
+      "end": 22.2,
+      "type": "speech",
+      "description": "A man's voice says, \"There's an active shooter in the building. This is not a drill. Lock your doors and shelter in place.\""
+    }
+  ]
+}

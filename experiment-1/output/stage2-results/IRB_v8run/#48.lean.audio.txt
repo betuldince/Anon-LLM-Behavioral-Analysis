@@ -1,0 +1,6 @@
+0.4-1.3s: gasp
+10.1-10.8s: gunshot
+11.2-11.6s: gunshot
+12.8-15.6s: A woman's voice says: "Oh my god! Get out of the building!"
+16.9-22.8s: A woman's voice says: "There is an active shooter in the building. This is not a drill. Lock your doors and shelter in place."
+25.8-73s: heavy breathing

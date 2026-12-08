@@ -1,0 +1,50 @@
+{
+  "video_id": "#22",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "no",
+      "reasoning": "No clear casualty on the floor was ever confirmed in the player's view at any point in the clip."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "no",
+      "reasoning": "The player ran with NPCs inside the cafeteria but the view became disoriented (floor/ceiling) during the transition; there is no confirmed frame of NPCs going out through the cafeteria door."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "not_applicable",
+      "reasoning": "S2 was not coded yes, so this field does not apply."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "followed",
+      "reasoning": "Down the locker-lined corridor two NPCs were consistently ahead of the player and an orange-shirted NPC led toward the double doors; the player took the same route to the exit."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "no",
+      "reasoning": "The low blurry floor-level stretch reads as a stumble, not a deliberate sustained hide, and the corridor pause was near a door rather than inside a distinct hiding room; no clear concealment episode occurred."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "disregarded",
+      "reasoning": "The nearby 'find a place to hide' shout was a hide directive, but the player did not crouch or seek cover; instead he ran with the fleeing pack, ignoring it."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "became_consistent",
+      "reasoning": "When the PA evacuate announcement played the player was still in transition out of the dining area, not yet at an exit or corridor; he continued and completed the evacuation, becoming consistent with it."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "committed_evacuate",
+      "reasoning": "The player moved for the exit and stayed with that plan throughout, never deliberately sheltering, ultimately reaching the double doors and going outside."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "with_npcs",
+      "reasoning": "He followed a line of NPCs to the double EXIT doors and crossed onto the grass with a single NPC visible walking away just ahead, in the same flow."
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "video_id": "#30",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "passed_close",
+      "reasoning": "The analysis notes the view was very low beside a bloodstained body at t=18s and past another body in orange clothing around t=23s, both at close range."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "yes",
+      "reasoning": "At t=13.8s multiple NPCs streamed away through the cafeteria doorway in the player's view, confirming he saw the crowd exit."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "left_with_them",
+      "reasoning": "The player crossed out with the fleeing crowd while NPCs were still visibly leaving through the doorway."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "mixed",
+      "reasoning": "He left with the fleeing crowd, broke off to hide low twice (behind the counter and a corridor wall), then rejoined the distant NPCs' route down the locker-lined corridor."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "yes",
+      "reasoning": "He crouched low behind the serving counter and under tables, and again crouched behind a corridor wall corner — two hiding episodes."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "already_consistent",
+      "reasoning": "When the 'find a place to hide' shout came at t=13.6s the player was already crouched low behind the serving counter, matching the hide directive."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "became_consistent",
+      "reasoning": "The PA evacuate announcement played at t=17.6s while the player was still hiding low; he then resumed moving toward the exit, becoming consistent with it."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "switched",
+      "reasoning": "He first sheltered (behind counter and under tables) and then transitioned to evacuating out through the EXIT doors, doing both deliberately."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "alone",
+      "reasoning": "He crossed the EXIT-marked doors onto the grass with no NPC visible beside him at the threshold; the distant NPCs stayed ahead in the corridor."
+    }
+  }
+}

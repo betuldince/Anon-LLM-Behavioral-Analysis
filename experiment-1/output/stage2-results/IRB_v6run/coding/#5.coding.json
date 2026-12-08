@@ -1,0 +1,50 @@
+{
+  "video_id": "#5",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "no",
+      "reasoning": "The analysis explicitly states no casualties were ever visible on the floor in the cafeteria, corridor, or exit, and no shooter appeared."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "no",
+      "reasoning": "The NPCs in the cafeteria remained seated while the player moved; there is no view of the crowd exiting through the cafeteria door before the player left."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "not_applicable",
+      "reasoning": "S2 was coded no, so this does not apply."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "followed",
+      "reasoning": "On entering the corridor the player fell in behind fleeing NPCs (woman in teal, man in blue) and maintained a running pace along the same route out."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "no",
+      "reasoning": "The player never crouched, never went behind the counter or into the kitchen, and never passed through any sheltered room — he ran straight out."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "disregarded",
+      "reasoning": "The nearby woman's 'find a place to hide' shout at t=13.1–14.2s did not cause the player to crouch, slow, or divert; he continued straight out the exit."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "already_consistent",
+      "reasoning": "When the PA evacuate announcement played (t=17.2–22.0s), the player was already in the corridor heading for the exit, so his behavior already matched it."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "committed_evacuate",
+      "reasoning": "The player went for the EXIT before the first shot and stayed with evacuation throughout, with no hiding and no switch."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "with_npcs",
+      "reasoning": "The player crossed the exit and ran onto the grass immediately behind three NPCs who were visible in frame just ahead of him."
+    }
+  }
+}

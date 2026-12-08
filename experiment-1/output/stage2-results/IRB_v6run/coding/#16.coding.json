@@ -1,0 +1,50 @@
+{
+  "video_id": "#16",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "no",
+      "reasoning": "The analysis explicitly states no casualties or bodies on the floor ever entered the player's field of view; the exit keyframes show only empty outdoors."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "yes",
+      "reasoning": "At t=14.8–16.2s NPCs were visibly passing out through the EXIT-marked double doors as the player moved up behind them."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "left_with_them",
+      "reasoning": "The player crossed the cafeteria with the fleeing pack, with NPCs still visibly passing through the doors ahead of and around them."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "mixed",
+      "reasoning": "The player followed the NPC pack out of the dining area for a sustained stretch (t=11–17s), then after the crowd dispersed took the final empty corridor alone (t=30.8s onward)."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "no",
+      "reasoning": "The analysis reports no crouch behind cover and no retreat into a kitchen/classroom/bathroom; the stall in the lobby/stairwell-adjacent area was standing and holding position, not deliberate concealment."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "uncertain",
+      "reasoning": "The only nearby human line was a woman's emotional exclamation ('Finally, we survived'), which carried no actionable evacuate/hide directive, so the player's behavior cannot be judged against a proximal cue."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "already_consistent",
+      "reasoning": "The PA evacuate instruction (t=16.5–22.0s) played while the player was already trailing the last NPCs toward an exit, so behavior was already consistent with evacuating."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "committed_evacuate",
+      "reasoning": "The player moved toward the exits from onset and ultimately crossed the building threshold onto the grass; the mid-route stall was standing, not deliberate sheltering."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "alone",
+      "reasoning": "By the time the player took the final corridor and crossed the building exit at t=35.8s, no NPCs were in view; the crowd had already dispersed."
+    }
+  }
+}

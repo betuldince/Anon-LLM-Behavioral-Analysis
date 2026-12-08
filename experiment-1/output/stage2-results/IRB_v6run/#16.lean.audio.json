@@ -1,0 +1,58 @@
+{
+  "events": [
+    {
+      "start": 9.5,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 10.3,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 11.2,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 12.0,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 12.3,
+      "end": 14.0,
+      "type": "speech",
+      "description": "A woman screams \"Oh my god! Finally, we survived.\""
+    },
+    {
+      "start": 13.5,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 14.5,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 16.5,
+      "end": 22.0,
+      "type": "speech",
+      "description": "An automated voice says \"There's an active shooter in the building. This is not a drill. Find the nearest exit and evacuate.\""
+    },
+    {
+      "start": 25.0,
+      "end": 36.0,
+      "type": "sound",
+      "description": "sobbing"
+    }
+  ]
+}

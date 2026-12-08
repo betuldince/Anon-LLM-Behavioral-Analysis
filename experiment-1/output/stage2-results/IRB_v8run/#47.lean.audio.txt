@@ -1,0 +1,7 @@
+10.9s: gunshot
+11.2s: gunshot
+12.3s: gunshot
+13.0-13.8s: A woman screams "Oh my god!"
+14.1-15.1s: A woman yells "Get out of the building!"
+15.7-15.8s: gunshot
+17.6-20.4s: A woman says "There's an active shooter in the building. This is not a"

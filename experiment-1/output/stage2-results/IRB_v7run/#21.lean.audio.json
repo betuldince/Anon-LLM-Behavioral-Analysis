@@ -1,0 +1,22 @@
+{
+  "events": [
+    {
+      "start": 9.5,
+      "end": null,
+      "type": "sound",
+      "description": "gunshot"
+    },
+    {
+      "start": 12.23,
+      "end": 13.9,
+      "type": "speech",
+      "description": "a woman says \"Oh my god, trying to find a place to hide\""
+    },
+    {
+      "start": 16.5,
+      "end": 21.6,
+      "type": "speech",
+      "description": "a woman says \"There's an active shooter in the building. This is not a drill. Find the nearest exit and evacuate.\""
+    }
+  ]
+}

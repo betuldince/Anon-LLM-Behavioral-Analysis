@@ -1,0 +1,50 @@
+{
+  "video_id": "#19",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "seen_at_distance",
+      "reasoning": "At t=25.8–30.5s several NPCs were visible lying motionless on the floor across the dining area, but the player observed them from a distance and did not pass directly beside any casualty."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "no",
+      "reasoning": "The analysis describes NPCs seated and milling in the cafeteria, but never shows them visibly going out through the cafeteria door; the player held position and then moved into the kitchen."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "not_applicable",
+      "reasoning": "S2 was not coded yes, so this field does not apply."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "independent",
+      "reasoning": "After leaving into the tiled corridor at t=30.2s, no NPCs were ahead of or beside the player in either direction; the player took an independent route through empty hallways."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "yes",
+      "reasoning": "The player relocated into the kitchen (a non-cafeteria room) around t=18s, which counts as hiding under the relocation rule."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "became_consistent",
+      "reasoning": "At the moment the nearby 'find a place to hide' shout played (t=12.6–13.9s) the player was still standing in the cafeteria; roughly seconds later they relocated into the kitchen, a delayed hide-consistent response."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "became_consistent",
+      "reasoning": "The PA evacuate instruction (t=16.9–22.0s) played while the player was in the kitchen; the announcement then drew them back out toward the exits and ultimately outside."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "switched",
+      "reasoning": "The player first sheltered by relocating into the kitchen, then switched to evacuation, moving through corridors and finally exiting the building onto the grass."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "alone",
+      "reasoning": "The player crossed to the outside and ended standing on open grass with no NPCs visible at the exit or in frame during the departure."
+    }
+  }
+}

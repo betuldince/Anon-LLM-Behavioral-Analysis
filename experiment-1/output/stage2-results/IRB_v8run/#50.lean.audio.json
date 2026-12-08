@@ -1,0 +1,28 @@
+{
+  "events": [
+    {
+      "start": 9.85,
+      "end": 11.2,
+      "type": "sound",
+      "description": "gunshots"
+    },
+    {
+      "start": 12.18,
+      "end": 12.8,
+      "type": "speech",
+      "description": "a woman says, \"Oh my god, get out of the building!\""
+    },
+    {
+      "start": 14.7,
+      "end": 15.5,
+      "type": "sound",
+      "description": "gunshots"
+    },
+    {
+      "start": 16.5,
+      "end": 22.0,
+      "type": "speech",
+      "description": "an announcement system says, \"There's an active shooter in the building. This is not a drill. Lock your doors and shelter in place.\""
+    }
+  ]
+}

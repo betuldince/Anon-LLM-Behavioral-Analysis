@@ -1,0 +1,6 @@
+10.0s: gunshot
+10.4s: gunshot
+12.4-12.8s: a woman says "Oh my god."
+13.4-14.4s: a person shouts "Get out of the building!"
+16.5-22.3s: a voice says "There's an active shooter in the building. This is not a drill. Lock your doors and shelter in place."
+25.4-71.6s: a person is crying or breathing heavily

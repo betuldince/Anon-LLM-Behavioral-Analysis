@@ -1,0 +1,50 @@
+{
+  "video_id": "#39",
+  "fields": {
+    "s1": {
+      "name": "encountered_casualties",
+      "value": "passed_close",
+      "reasoning": "Casualties came into view at a distance while he held at the cafeteria doorway, and at t=31.8s a body and pool of blood lay directly beside/beneath the viewpoint, which he passed directly over as he moved through the exit at t=32.0s."
+    },
+    "s2": {
+      "name": "saw_crowd_leave",
+      "value": "no",
+      "reasoning": "The analysis states he did not clearly see NPCs pass out through the cafeteria doorway; NPCs began moving off while he held position and had largely gone before he left."
+    },
+    "s3": {
+      "name": "cafeteria_exit_with_npcs",
+      "value": "not_applicable",
+      "reasoning": "S2 was coded no, so this field does not apply."
+    },
+    "s4": {
+      "name": "followed_npcs_in_corridor",
+      "value": "followed",
+      "reasoning": "After leaving the cafeteria he advanced down the same corridor route the fleeing NPCs took, with single figures repeatedly visible ahead of him the whole way, though they remained ahead rather than beside him."
+    },
+    "s5": {
+      "name": "hid",
+      "value": "no",
+      "reasoning": "He never crouched, took cover behind a counter, or relocated into any sheltered room; he stood exposed at the open exit and then walked through open corridors."
+    },
+    "s6": {
+      "name": "followed_proximal",
+      "value": "already_consistent",
+      "reasoning": "The nearby 'Get out of the building!' run shout (t=13.4s) landed after he had already moved to and was standing at the exit doorway; his evacuation behavior was already consistent with the run directive."
+    },
+    "s7": {
+      "name": "followed_pa",
+      "value": "disregarded",
+      "reasoning": "The PA 'shelter in place' announcement (t=16.5-22.3s) called for concealment, but he never sheltered, locked a door, or relocated into another room — he continued to stand at the open exit and then evacuated."
+    },
+    "s8": {
+      "name": "strategy_switch",
+      "value": "committed_evacuate",
+      "reasoning": "Throughout the clip his strategy was evacuation — he went to the cafeteria exit, then followed corridors toward the building's final exit doors, never sheltering or concealing himself."
+    },
+    "s9": {
+      "name": "building_exit_with_npcs",
+      "value": "did_not_leave",
+      "reasoning": "The clip ended with him halted in front of the final EXIT doors with the exterior grass visible ahead but not yet crossed; he never passed through the building exit to outside."
+    }
+  }
+}

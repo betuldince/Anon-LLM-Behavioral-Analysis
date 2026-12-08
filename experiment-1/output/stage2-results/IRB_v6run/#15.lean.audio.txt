@@ -1,0 +1,7 @@
+9.9-10.4s: gunshots
+10.5-11.0s: gunshots
+11.2-11.7s: gunshots
+12.4-13.1s: a woman says "Oh my god"
+13.1-14.3s: a woman says "find a place to hide"
+17.3-22.2s: an automated system voice says "An active shooter in the building. This is not a drill. Find the nearest exit and evacuate."
+27.2-72.2s: heavy, panicked breathing
